@@ -74,5 +74,19 @@ installing to /Library/Frameworks/R.framework/Versions/3.2/Resources/library/Pea
 
 Ubuntu/g++
 ```
-TODO
+* installing to library ‘/gs/home/thocking/lib64/R/library’
+* installing *source* package ‘PeakSegPipeline’ ...
+** libs
+g++ -std=c++0x -I/home/thocking/lib64/R/include -DNDEBUG  "-I/home/thocking/include"    -fpic  -g -O2 -c PeakSegFPOPLog.cpp -o PeakSegFPOPLog.o
+g++ -std=c++0x -I/home/thocking/lib64/R/include -DNDEBUG  "-I/home/thocking/include"    -fpic  -g -O2 -c funPieceListLog.cpp -o funPieceListLog.o
+g++ -std=c++0x -I/home/thocking/lib64/R/include -DNDEBUG  "-I/home/thocking/include"    -fpic  -g -O2 -c interface.cpp -o interface.o
+g++ -std=c++0x -shared -L/home/thocking/lib -Wl,-rpath=/home/thocking/lib -o PeakSegPipeline.so PeakSegFPOPLog.o funPieceListLog.o interface.o -ldb_stl
+installing to /gs/home/thocking/lib64/R/library/PeakSegPipeline/libs
+** R
+** preparing package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded
+* DONE (PeakSegPipeline)
 ```
