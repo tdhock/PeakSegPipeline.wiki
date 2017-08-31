@@ -1,6 +1,6 @@
 ### Installing UCSC command line programs
 
-Install by downloading pre-compiled binaries:
+Install by downloading pre-compiled binaries. In the code below we download the binaries to ~/bin, so make sure that directory is on your PATH.
 
 ```
 cd ~/bin
