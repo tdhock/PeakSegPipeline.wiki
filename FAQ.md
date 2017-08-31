@@ -1,23 +1,52 @@
 ### Compiler installation problems
 
-If you see the following, you need to install BerkeleyDB STL headers, or tell R where to find them:
+If you see the following, you need to install BerkeleyDB STL headers, or tell R where to find them.
 
+Ubuntu/g++
 ```
 * installing *source* package ‘PeakSegPipeline’ ...
 ** libs
 g++ -std=c++0x -I/home/thocking/lib64/R/include -DNDEBUG  -I/usr/local/include    -fpic  -g -O2 -c PeakSegFPOPLog.cpp -o PeakSegFPOPLog.o
 PeakSegFPOPLog.cpp:10:26: error: dbstl_vector.h: No such file or directory
 PeakSegFPOPLog.cpp: In function ‘int PeakSegFPOP_disk(char*, char*)’:
-PeakSegFPOPLog.cpp:149: error: ‘dbstl’ has not been declared
-PeakSegFPOPLog.cpp:149: error: expected primary-expression before ‘>’ token
-PeakSegFPOPLog.cpp:149: error: ‘funTraits’ was not declared in this scope
-PeakSegFPOPLog.cpp:150: error: ‘dbstl’ has not been declared
-PeakSegFPOPLog.cpp:150: error: expected primary-expression before ‘>’ token
-PeakSegFPOPLog.cpp:150: error: ‘::instance’ has not been declared
-PeakSegFPOPLog.cpp:156: error: ‘DbEnv’ was not declared in this scope
-PeakSegFPOPLog.cpp:156: error: ‘env’ was not declared in this scope
-PeakSegFPOPLog.cpp:157: error: ‘Db’ was not declared in this scope
-PeakSegFPOPLog.cpp:157: error: ‘db’ was not declared in this scope
-PeakSegFPOPLog.cpp:157: error: ‘dbstl’ has not been declared
-PeakSegFPOPLog.cpp:157: error: ‘DB_RECNO’ was not declared in this scope
+```
+
+MacOS/clang++
+```
+* installing to library '/Library/Frameworks/R.framework/Versions/3.2/Resources/library'
+* installing *source* package 'PeakSegPipeline' ...
+** libs
+clang++ -std=c++11 -I/Library/Frameworks/R.framework/Resources/include -DNDEBUG  -I/usr/local/include -I/usr/local/include/freetype2 -I/opt/X11/include    -fPIC  -Wall -mtune=core2 -g -O2 -c PeakSegFPOPLog.cpp -o PeakSegFPOPLog.o
+PeakSegFPOPLog.cpp:10:10: fatal error: 'dbstl_vector.h' file not found
+#include <dbstl_vector.h>
+         ^
+1 error generated.
+make: *** [PeakSegFPOPLog.o] Error 1
+ERROR: compilation failed for package 'PeakSegPipeline'
+```
+
+If you install BerkeleyDB STL to a standard directory, e.g. /usr/local, then you should be able to redo the package installation/compilation and everything should work fine.
+
+However if you don't have root, you may need to install BerkeleyDB STL to a non-standard directory, e.g. your home directory:
+```
+curl -OL http://download.oracle.com/berkeley-db/db-6.2.23.NC.tar.gz
+tar xf db-6.2.23.NC.tar.gz
+cd db-6.2.23.NC/build_unix
+../dist/configure --prefix=$HOME --enable-stl
+make
+make install
+```
+
+In that case, you need to tell R where to find BerkeleyDB STL. The [R Installation and Administration Manual, section Customizing Package Compilation](https://cran.r-project.org/doc/manuals/R-admin.html#Customizing-package-compilation) explains that you can do this by putting the following code in your ~/.R/Makevars file.
+
+MacOS/clang++
+```
+CPPFLAGS=-I${HOME}/include
+LDFLAGS=-L${HOME}/lib
+```
+
+Ubuntu/g++
+```
+CPPFLAGS=-I${HOME}/include
+LDFLAGS=-L${HOME}/lib -Wl,-rpath=${HOME}/lib
 ```
