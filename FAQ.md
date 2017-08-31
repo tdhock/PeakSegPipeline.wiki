@@ -1,6 +1,14 @@
-### Installing UCSC command line programs
+## Installing UCSC command line programs
 
-Install by downloading pre-compiled binaries. In the code below we download the binaries to ~/bin, so make sure that directory is on your PATH.
+The PeakSegPipeline requires the following UCSC tools, which can be installed either as pre-compiled binaries or by compiling the source code.
+- bigWigInfo
+- bigWigToBedGraph
+- bedToBigBed
+- bedGraphToBigWig
+
+### Install pre-compiled binaries
+
+Check [this page](http://hgdownload.soe.ucsc.edu/admin/exe/) to see if UCSC has already compiled a binary for your system. For example I use Ubuntu on a machine with a 64-bit CPU, so that is the linux.x86_64 set of binaries. In the code below we download the binaries to ~/bin, so make sure that directory is on your PATH.
 
 ```
 cd ~/bin
@@ -10,6 +18,8 @@ curl -OL http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/bedToBigBed
 curl -OL http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/bedGraphToBigWig
 chmod a+x *
 ```
+
+### Download and compile source code
 
 Install by downloading and compiling the source code. Note the first line installs some development libraries, which are required.
 ```
@@ -32,7 +42,7 @@ done
 
 Note that the binaries are installed to ~/bin/$MACHTYPE, so you will either have to add that directory to your PATH, or move the binaries to another directory on your PATH.
 
-### Compiler installation problems
+## Compiler installation problems
 
 If you see the following, you need to install BerkeleyDB STL headers, or tell R where to find them.
 
