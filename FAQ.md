@@ -1,3 +1,37 @@
+### Installing UCSC command line programs
+
+Install by downloading pre-compiled binaries:
+
+```
+cd ~/bin
+curl -OL http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/bigWigInfo
+curl -OL http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/bigWigToBedGraph
+curl -OL http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/bedToBigBed
+curl -OL http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/bedGraphToBigWig
+chmod a+x *
+```
+
+Install by downloading and compiling the source code. Note the first line installs some development libraries, which are required.
+```
+sudo aptitude install libmysqlclient-dev uuid-dev
+cd
+if [ ! -e jksrc.zip ]; then curl -OL http://hgdownload.soe.ucsc.edu/admin/jksrc.zip;fi
+rm -rf kent
+unzip jksrc.zip
+export MACHTYPE=$(uname -m)
+mkdir -p ~/bin/$MACHTYPE
+cd kent/src
+make libs
+cd utils
+for util in bigWigToBedGraph bedToBigBed bigWigInfo bedGraphToBigWig; do
+    cd $util
+    make
+    cd ..
+done
+```
+
+Note that the binaries are installed to ~/bin/$MACHTYPE, so you will either have to add that directory to your PATH, or move the binaries to another directory on your PATH.
+
 ### Compiler installation problems
 
 If you see the following, you need to install BerkeleyDB STL headers, or tell R where to find them.
