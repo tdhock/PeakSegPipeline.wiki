@@ -42,7 +42,7 @@ done
 
 Note that the binaries are installed to ~/bin/$MACHTYPE, so you will either have to add that directory to your PATH, or move the binaries to another directory on your PATH.
 
-## Compiler installation problems
+## Installing BerkeleyDB STL
 
 If you see the following, you need to install BerkeleyDB STL headers, or tell R where to find them.
 
@@ -69,7 +69,12 @@ make: *** [PeakSegFPOPLog.o] Error 1
 ERROR: compilation failed for package 'PeakSegPipeline'
 ```
 
-If you install BerkeleyDB STL to a standard directory, e.g. /usr/local, then you should be able to redo the package installation/compilation and everything should work fine.
+If you install BerkeleyDB STL to a standard directory, e.g. /usr/local, then you should be able to redo the package installation/compilation and everything should work fine. The easiest way to do this is with your system package manager, for example on Ubuntu the following commands install a C++ compiler and the BerkeleyDB STL development library.
+
+```
+sudo aptitude install build-essential libdb6.0++-dev libdb6.0-stl-dev
+
+```
 
 However if you don't have root, you may need to install BerkeleyDB STL to a non-standard directory, e.g. your home directory:
 ```
