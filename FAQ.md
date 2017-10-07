@@ -2955,4 +2955,73 @@ There were 50 or more warnings (use warnings() to see the first 50)
 + }
 > 
 tdhock@recycled:~/R/PeakSegPipeline(master)$ 
+tdhock@recycled:~/R/PeakSegPipeline.wiki(master)$ R -e 'library(PeakSegPipeline);options(width=100);devtools::session_info()'
+
+R version 3.4.1 (2017-06-30) -- "Single Candle"
+Copyright (C) 2017 The R Foundation for Statistical Computing
+Platform: i686-pc-linux-gnu (32-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+  Natural language support but running in an English locale
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> library(PeakSegPipeline);options(width=100);devtools::session_info()
+Session info --------------------------------------------------------------------------------------
+ setting  value                       
+ version  R version 3.4.1 (2017-06-30)
+ system   i686, linux-gnu             
+ ui       X11                         
+ language en_US                       
+ collate  en_US.UTF-8                 
+ tz       Canada/Eastern              
+ date     2017-10-06                  
+
+Packages ------------------------------------------------------------------------------------------
+ package         * version    date       source                                  
+ animint2          2017.06.13 2017-08-23 local                                   
+ base            * 3.4.1      2017-08-02 local                                   
+ colorspace        1.3-0      2016-11-01 R-Forge (R 3.3.1)                       
+ compiler          3.4.1      2017-08-02 local                                   
+ data.table        1.10.5     2017-08-28 Github (Rdatatable/data.table@a869907)  
+ datasets        * 3.4.1      2017-08-02 local                                   
+ devtools          1.13.2     2017-06-02 cran (@1.13.2)                          
+ digest            0.6.12     2017-01-27 cran (@0.6.12)                          
+ geometry          0.3-6      2015-09-09 CRAN (R 3.2.2)                          
+ ggplot2           2.1.0      2017-03-25 Github (faizan-khan-iit/ggplot2@5fb99d0)
+ ggplot2Animint    2.1.0.99   2017-08-16 Github (faizan-khan-iit/ggplot2@e62066b)
+ graphics        * 3.4.1      2017-08-02 local                                   
+ grDevices       * 3.4.1      2017-08-02 local                                   
+ grid              3.4.1      2017-08-02 local                                   
+ gtable            0.2.0      2016-02-26 CRAN (R 3.2.2)                          
+ magic             1.5-6      2013-11-20 CRAN (R 3.2.2)                          
+ memoise           1.1.0      2017-04-21 cran (@1.1.0)                           
+ methods         * 3.4.1      2017-08-02 local                                   
+ munsell           0.4.3      2016-02-13 CRAN (R 3.2.2)                          
+ namedCapture      2017.01.15 2017-04-29 Github (tdhock/namedCapture@1da425b)    
+ parallel          3.4.1      2017-08-02 local                                   
+ PeakError         2017.06.19 2017-06-21 local                                   
+ PeakSegJoint      2017.08.11 2017-08-29 local                                   
+ PeakSegPipeline * 2017.09.01 2017-10-06 local                                   
+ penaltyLearning   2017.07.12 2017-08-07 local                                   
+ plyr              1.8.4      2016-06-08 CRAN (R 3.2.2)                          
+ Rcpp              0.12.12    2017-07-15 cran (@0.12.12)                         
+ scales            0.4.1      2016-11-09 CRAN (R 3.3.1)                          
+ stats           * 3.4.1      2017-08-02 local                                   
+ utils           * 3.4.1      2017-08-02 local                                   
+ WeightedROC       2017.08.25 2017-08-25 local                                   
+ withr             2.0.0      2017-07-28 cran (@2.0.0)                           
+ xtable            1.8-2      2016-01-26 R-Forge (R 3.2.2)                       
+> 
+> 
+tdhock@recycled:~/R/PeakSegPipeline.wiki(master)$ 
 ```
