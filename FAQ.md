@@ -140,6 +140,29 @@ installing to /gs/home/thocking/lib64/R/library/PeakSegPipeline/libs
 * DONE (PeakSegPipeline)
 ```
 
+### What is the problem with my labels file?
+
+#### Labels file with no sample groups
+
+The following is incorrect because there are positive labels with no
+sample groups.
+
+````
+chr2L:72,965-73,182 peakStart
+chr2L:74,242-74,305 peakEnd
+chr2L:75,000-76,000 noPeaks
+```
+
+For example the following is OK, because each positive label has two
+sample groups labeled as up (no sample groups should be present for
+negative/noPeaks labels).
+
+````
+chr2L:72,965-73,182 peakStart monocyte bcell
+chr2L:74,242-74,305 peakEnd monocyte bcell
+chr2L:75,000-76,000 noPeaks
+```
+
 ### What should the test output look like?
 
 ```
