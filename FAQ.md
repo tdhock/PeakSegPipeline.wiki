@@ -165,4 +165,4 @@ chr2L:75,000-76,000 noPeaks
 
 ### What should I see when running test-pipeline-input.R?
 
-See [test-pipeline-input].
+See [test-pipeline-input](test-pipeline-input).
