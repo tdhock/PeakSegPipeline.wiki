@@ -1,6 +1,6 @@
 
 The PeakSegPipeline consists of seven steps. Below we give the command
-lines for the [[file:tests/testthat/test-pipeline-demo.R]] project
+lines for the [[file:../tests/testthat/test-pipeline-demo.R]] project
 directory, =~/PeakSegPipeline-test/demo=.
 
 *** Step 1: convert labels, create problem directories, and shell scripts
@@ -16,7 +16,7 @@ PeakSegPipeline::convert_labels("~/PeakSegPipeline-test/demo")
 Since the human genome is so large, we recommend to do model training
 and peak prediction in parallel. To use a PBS cluster/batch job
 system, specify your configuration/script headers via the
-[[file:create_problems_all.R][PeakSegPipeline::create_problems_all]]
+[[file:../create_problems_all.R][PeakSegPipeline::create_problems_all]]
 with a =PBS.header= argument.  For example I use the following header
 on Compute Canada's
 [[http://www.hpc.mcgill.ca/index.php/guillimin-status][guillimin]]. NOTE:
