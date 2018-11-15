@@ -4,13 +4,13 @@ When running
 R -e 'source("https://raw.githubusercontent.com/tdhock/PeakSegPipeline/master/tests/testthat/test-pipeline-input.R")'
 #+END_SRC
 
-I got the following terminal output on my laptop:
+I got the following terminal output on my laptop: (last updated 15 Nov 2018)
 
 #+BEGIN_SRC shell-script
-tdhock@recycled:~/R/PeakSegPipeline/tests/testthat(master*)$ R -e 'source("https://raw.githubusercontent.com/tdhock/PeakSegPipeline/master/tests/testthat/test-pipeline-input.R")'
+tdhock@recycled:~$ R -e 'source("https://raw.githubusercontent.com/tdhock/PeakSegPipeline/master/tests/testthat/test-pipeline-input.R")'
 
-R version 3.4.2 (2017-09-28) -- "Short Summer"
-Copyright (C) 2017 The R Foundation for Statistical Computing
+R version 3.5.1 (2018-07-02) -- "Feather Spray"
+Copyright (C) 2018 The R Foundation for Statistical Computing
 Platform: i686-pc-linux-gnu (32-bit)
 
 R is free software and comes with ABSOLUTELY NO WARRANTY.
@@ -29,1047 +29,1379 @@ Type 'q()' to quit R.
 
 > source("https://raw.githubusercontent.com/tdhock/PeakSegPipeline/master/tests/testthat/test-pipeline-input.R")
 Loading required package: httr
-chr10	33061000	33061017	0.3256
-chr10	33061017	33061022	0.2442
-chr10	33061022	33061029	0.1628
-chr10	33061029	33061061	0.2442
-chr10	33061061	33061079	0.3256
-chr10	33061079	33061083	0.2442
-chr10	33061083	33061100	0.3256
-chr10	33061100	33061129	0.2442
-chr10	33061129	33061130	0.1628
-chr10	33061130	33061151	0.2442
 Reading /home/tdhock/PeakSegPipeline-test/non-integer/labels/some_labels.txt
 5 chunks, 19 label lines
-labeled sample groups: kidney, bcell, Input
-Wrote 19 labels to /home/tdhock/PeakSegPipeline-test/non-integer/samples/bcell/MS010302/labels.bed
+labeled sample groups: kidney, Input
 Wrote 19 labels to /home/tdhock/PeakSegPipeline-test/non-integer/samples/Input/MS010302/labels.bed
 Wrote 19 labels to /home/tdhock/PeakSegPipeline-test/non-integer/samples/kidney/MS002201/labels.bed
 Read 1 problems from /home/tdhock/PeakSegPipeline-test/non-integer/problems.bed
-Writing    1 /    3 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/non-integer/samples/bcell/MS010302/problems
-Writing    2 /    3 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/non-integer/samples/Input/MS010302/problems
-Writing    3 /    3 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/non-integer/samples/kidney/MS002201/problems
+Writing    1 /    2 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/non-integer/samples/Input/MS010302/problems
+Writing    2 /    2 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/non-integer/samples/kidney/MS002201/problems
 Writing 1 jointProblems.bed.sh scripts.
 Writing 5 chunks in /home/tdhock/PeakSegPipeline-test/non-integer/problems/chr10:18024675-38818835
-head: cannot open ‘/home/tdhock/PeakSegPipeline-test/non-integer/samples/bcell/MS010302/problems/chr10:18024675-38818835/coverage.bedGraph’ for reading: No such file or directory
-bigWigToBedGraph -chrom=chr10 -start=18024675 -end=38818835 /home/tdhock/PeakSegPipeline-test/non-integer/samples/bcell/MS010302/coverage.bigWig /home/tdhock/PeakSegPipeline-test/non-integer/samples/bcell/MS010302/problems/chr10:18024675-38818835/coverage.bedGraph 
         chrom chromStart chromEnd coverage count.num.str count.int
-     1: chr10   33061000 33061003   0.5570         0.557         1
-     2: chr10   33061003 33061007   0.6684        0.6684         1
-     3: chr10   33061007 33061023   0.5570         0.557         1
-     4: chr10   33061023 33061025   0.4456        0.4456         0
-     5: chr10   33061025 33061044   0.3342        0.3342         0
+     1: chr10   33061063 33061100   0.1242        0.1242         0
+     2: chr10   33061100 33061116   0.2484        0.2484         0
+     3: chr10   33061116 33061144   0.3726        0.3726         0
+     4: chr10   33061144 33061163   0.4968        0.4968         0
+     5: chr10   33061163 33061200   0.3726        0.3726         0
     ---                                                           
-245539: chr10   38818819 38818821   0.7798        0.7798         1
-245540: chr10   38818821 38818828   0.6684        0.6684         1
-245541: chr10   38818828 38818833   0.5570         0.557         1
-245542: chr10   38818833 38818834   0.4456        0.4456         0
-245543: chr10   38818834 38818835   0.2228        0.2228         0
+277372: chr10   38818823 38818826   1.2420         1.242         1
+277373: chr10   38818826 38818830   0.9936        0.9936         1
+277374: chr10   38818830 38818833   0.8694        0.8694         1
+277375: chr10   38818833 38818834   0.6210         0.621         1
+277376: chr10   38818834 38818835   0.3726        0.3726         0
         count.int.str
-     1:             1
-     2:             1
-     3:             1
+     1:             0
+     2:             0
+     3:             0
      4:             0
      5:             0
     ---              
-245539:             1
-245540:             1
-245541:             1
-245542:             0
-245543:             0
-chr10	33061000	33061017	4
-chr10	33061017	33061022	3
-chr10	33061022	33061029	2
-chr10	33061029	33061061	3
-chr10	33061061	33061079	4
-chr10	33061079	33061083	3
-chr10	33061083	33061100	4
-chr10	33061100	33061129	3
-chr10	33061129	33061130	2
-chr10	33061130	33061151	3
+277372:             1
+277373:             1
+277374:             1
+277375:             1
+277376:             0
 Reading /home/tdhock/PeakSegPipeline-test/input/labels/some_labels.txt
 5 chunks, 19 label lines
-labeled sample groups: kidney, bcell, Input
-Wrote 19 labels to /home/tdhock/PeakSegPipeline-test/input/samples/bcell/MS010302/labels.bed
+labeled sample groups: kidney, Input
 Wrote 19 labels to /home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/labels.bed
 Wrote 19 labels to /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/labels.bed
 Read 1 problems from /home/tdhock/PeakSegPipeline-test/input/problems.bed
-Writing    1 /    3 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/input/samples/bcell/MS010302/problems
-Writing    2 /    3 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/problems
-Writing    3 /    3 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/problems
+Writing    1 /    2 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/problems
+Writing    2 /    2 samples 19 labels 1 labeled problems /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/problems
 Writing 1 jointProblems.bed.sh scripts.
 Writing 5 chunks in /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835
-Next = 0, Inf mc.cores= 2 
-   penalty  peaks     status fp fn errors
-1:     Inf      0   feasible  0  9      9
-2:       0 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 230.993363251413 mc.cores= 2 
-    penalty  peaks     status fp fn errors
-1:      Inf      0   feasible  0  9      9
-2: 230.9934   5793 infeasible 18  0     18
-3:   0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 4326.78165464329 mc.cores= 2 
-     penalty  peaks     status fp fn errors
-1:       Inf      0   feasible  0  9      9
-2: 4326.7817     42   feasible  6  0      6
-3:  230.9934   5793 infeasible 18  0     18
-4:    0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 552.438827931515, 521142.152997963 mc.cores= 2 
-       penalty  peaks     status fp fn errors
-1:         Inf      0   feasible  0  9      9
-2: 521142.1530      3   feasible  2  7      9
-3:   4326.7817     42   feasible  6  0      6
-4:    552.4388   2009 infeasible 18  0     18
-5:    230.9934   5793 infeasible 18  0     18
-6:      0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 930.340985951263, 41172.9969202028 mc.cores= 2 
-       penalty  peaks     status fp fn errors
-1:         Inf      0   feasible  0  9      9
-2: 521142.1530      3   feasible  2  7      9
-3:  41172.9969     14   feasible  2  0      2
-4:   4326.7817     42   feasible  6  0      6
-5:    930.3410    690 infeasible 16  0     16
-6:    552.4388   2009 infeasible 18  0     18
-7:    230.9934   5793 infeasible 18  0     18
-8:      0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 10203.9436417695, 120003.314356215 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0  9      9
- 2: 521142.1530      3   feasible  2  7      9
- 3: 120003.3144      7   feasible  1  2      3
- 4:  41172.9969     14   feasible  2  0      2
- 5:  10203.9436     25   feasible  5  0      5
- 6:   4326.7817     42   feasible  6  0      6
- 7:    930.3410    690 infeasible 16  0     16
- 8:    552.4388   2009 infeasible 18  0     18
- 9:    230.9934   5793 infeasible 18  0     18
-10:      0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 16219.5865459245, 66242.0913512986 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0  9      9
- 2: 521142.1530      3   feasible  2  7      9
- 3: 120003.3144      7   feasible  1  2      3
- 4:  66242.0914     10   feasible  1  0      1
- 5:  41172.9969     14   feasible  2  0      2
- 6:  16219.5865     19   feasible  3  0      3
- 7:  10203.9436     25   feasible  5  0      5
- 8:   4326.7817     42   feasible  6  0      6
- 9:    930.3410    690 infeasible 16  0     16
-10:    552.4388   2009 infeasible 18  0     18
-11:    230.9934   5793 infeasible 18  0     18
-12:      0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 49780.3591701384, 88191.0675928455 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0  9      9
- 2: 521142.1530      3   feasible  2  7      9
- 3: 120003.3144      7   feasible  1  2      3
- 4:  88191.0676      8   feasible  1  2      3
- 5:  66242.0914     10   feasible  1  0      1
- 6:  49780.3592     12   feasible  2  0      2
- 7:  41172.9969     14   feasible  2  0      2
- 8:  16219.5865     19   feasible  3  0      3
- 9:  10203.9436     25   feasible  5  0      5
-10:   4326.7817     42   feasible  6  0      6
-11:    930.3410    690 infeasible 16  0     16
-12:    552.4388   2009 infeasible 18  0     18
-13:    230.9934   5793 infeasible 18  0     18
-14:      0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 54862.9123258574, 80848.3365307477 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0  9      9
- 2: 521142.1530      3   feasible  2  7      9
- 3: 120003.3144      7   feasible  1  2      3
- 4:  88191.0676      8   feasible  1  2      3
- 5:  80848.3365      9   feasible  1  2      3
- 6:  66242.0914     10   feasible  1  0      1
- 7:  54862.9123     11   feasible  1  0      1
- 8:  49780.3592     12   feasible  2  0      2
- 9:  41172.9969     14   feasible  2  0      2
-10:  16219.5865     19   feasible  3  0      3
-11:  10203.9436     25   feasible  5  0      5
-12:   4326.7817     42   feasible  6  0      6
-13:    930.3410    690 infeasible 16  0     16
-14:    552.4388   2009 infeasible 18  0     18
-15:    230.9934   5793 infeasible 18  0     18
-16:      0.0000 115915 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-head: cannot open ‘/home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/problems/chr10:18024675-38818835/coverage.bedGraph’ for reading: No such file or directory
 bigWigToBedGraph -chrom=chr10 -start=18024675 -end=38818835 /home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/coverage.bigWig /home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/problems/chr10:18024675-38818835/coverage.bedGraph 
+19 labels in chr10:18024675-38818835 
 Next = 0, Inf mc.cores= 2 
-   penalty peaks     status fp fn errors
-1:     Inf     0   feasible  0  2      2
-2:       0 89411 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+   penalty peaks fp fn errors
+1:       0 89411 19  0     19
+2:     Inf     0  0  2      2
+0.476501 minutes elapsed / 5.000000 limit
+Target interval: 5.531713 Inf change: Inf NaN
 Next = 252.576236683382 mc.cores= 2 
-    penalty peaks     status fp fn errors
-1:      Inf     0   feasible  0  2      2
-2: 252.5762  4938 infeasible 18  0     18
-3:   0.0000 89411 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+    penalty peaks fp fn errors
+1:   0.0000 89411 19  0     19
+2: 252.5762  4938 18  0     18
+3:      Inf     0  0  2      2
+1.008586 minutes elapsed / 5.000000 limit
+Target interval: 8.337237 Inf change: 2.805524 NaN
 Next = 4176.53405795013 mc.cores= 2 
-     penalty peaks     status fp fn errors
-1:       Inf     0   feasible  0  2      2
-2: 4176.5341    10   feasible 12  0     12
-3:  252.5762  4938 infeasible 18  0     18
-4:    0.0000 89411 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+     penalty peaks fp fn errors
+1:    0.0000 89411 19  0     19
+2:  252.5762  4938 18  0     18
+3: 4176.5341    10 12  0     12
+4:       Inf     0  0  2      2
+1.732639 minutes elapsed / 5.000000 limit
+Target interval: 14.396637 Inf change: 6.059400 NaN
 Next = 1788050.95083481 mc.cores= 2 
-        penalty peaks     status fp fn errors
-1:          Inf     0   feasible  0  2      2
-2: 1788050.9508     1   feasible  1  2      3
-3:    4176.5341    10   feasible 12  0     12
-4:     252.5762  4938 infeasible 18  0     18
-5:       0.0000 89411 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-head: cannot open ‘/home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/problems/chr10:18024675-38818835/coverage.bedGraph’ for reading: No such file or directory
-bigWigToBedGraph -chrom=chr10 -start=18024675 -end=38818835 /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/coverage.bigWig /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/problems/chr10:18024675-38818835/coverage.bedGraph 
+        penalty peaks fp fn errors
+1:       0.0000 89411 19  0     19
+2:     252.5762  4938 18  0     18
+3:    4176.5341    10 12  0     12
+4: 1788050.9508     1  1  2      3
+5:          Inf     0  0  2      2
+2.324000 minutes elapsed / 5.000000 limit
+Target interval: 16.685831 Inf change: 2.289194 NaN
+Next = 26426.9587447508 mc.cores= 2 
+        penalty peaks fp fn errors
+1:       0.0000 89411 19  0     19
+2:     252.5762  4938 18  0     18
+3:    4176.5341    10 12  0     12
+4:   26426.9587     3  2  0      2
+5: 1788050.9508     1  1  2      3
+6:          Inf     0  0  2      2
+3.090248 minutes elapsed / 5.000000 limit
+Target interval: 16.685831 Inf change: 0.000000 NaN
+Next = 91583.9843795932, 7810.66570622437 mc.cores= 2 
+        penalty peaks fp fn errors
+1:       0.0000 89411 19  0     19
+2:     252.5762  4938 18  0     18
+3:    4176.5341    10 12  0     12
+4:    7810.6657     5  3  0      3
+5:   26426.9587     3  2  0      2
+6:   91583.9844     2  1  0      1
+7: 1788050.9508     1  1  2      3
+8:          Inf     0  0  2      2
+3.900735 minutes elapsed / 5.000000 limit
+Target interval: 10.324785 11.936160 change: -6.361046 -Inf
+19 labels in chr10:18024675-38818835 
 Next = 0, Inf mc.cores= 2 
-   penalty  peaks     status fp fn errors
-1:     Inf      0   feasible  0 11     11
-2:       0 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+   penalty  peaks fp fn errors
+1:       0 188109 19  0     19
+2:     Inf      0  0 11     11
+0.864045 minutes elapsed / 5.000000 limit
+Target interval: 5.547819 Inf change: Inf NaN
 Next = 256.677224108443 mc.cores= 2 
-    penalty  peaks     status fp fn errors
-1:      Inf      0   feasible  0 11     11
-2: 256.6772   5303 infeasible 17  0     17
-3:   0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+    penalty  peaks fp fn errors
+1:   0.0000 188109 19  0     19
+2: 256.6772   5303 17  0     17
+3:      Inf      0  0 11     11
+2.118791 minutes elapsed / 5.000000 limit
+Target interval: 9.079821 Inf change: 3.532002 NaN
 Next = 8776.39558337603 mc.cores= 2 
-     penalty  peaks     status fp fn errors
-1:       Inf      0   feasible  0 11     11
-2: 8776.3956     45 infeasible  8  2     10
-3:  256.6772   5303 infeasible 17  0     17
-4:    0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+     penalty  peaks fp fn errors
+1:    0.0000 188109 19  0     19
+2:  256.6772   5303 17  0     17
+3: 8776.3956     45  8  2     10
+4:       Inf      0  0 11     11
+3.760995 minutes elapsed / 5.000000 limit
+Target interval: 6.548532 13.767020 change: -2.531289 -Inf
 Next = 698.218644190145, 952666.492166474 mc.cores= 2 
-       penalty  peaks     status fp fn errors
-1:         Inf      0   feasible  0 11     11
-2: 952666.4922      2   feasible  4 10     14
-3:   8776.3956     45 infeasible  8  2     10
-4:    698.2186   1611 infeasible 17  0     17
-5:    256.6772   5303 infeasible 17  0     17
-6:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 1353.86288142195, 145835.285384448 mc.cores= 2 
-       penalty  peaks     status fp fn errors
-1:         Inf      0   feasible  0 11     11
-2: 952666.4922      2   feasible  4 10     14
-3: 145835.2854     13   feasible  2  2      4
-4:   8776.3956     45 infeasible  8  2     10
-5:   1353.8629    482 infeasible 15  0     15
-6:    698.2186   1611 infeasible 17  0     17
-7:    256.6772   5303 infeasible 17  0     17
-8:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 29364.6916964153, 484658.830658723 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0 11     11
- 2: 952666.4922      2   feasible  4 10     14
- 3: 484658.8307      6   feasible  2  4      6
- 4: 145835.2854     13   feasible  2  2      4
- 5:  29364.6917     22   feasible  3  2      5
- 6:   8776.3956     45 infeasible  8  2     10
- 7:   1353.8629    482 infeasible 15  0     15
- 8:    698.2186   1611 infeasible 17  0     17
- 9:    256.6772   5303 infeasible 17  0     17
-10:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 63608.8092565818, 295118.695227962 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0 11     11
- 2: 952666.4922      2   feasible  4 10     14
- 3: 484658.8307      6   feasible  2  4      6
- 4: 295118.6952      9   feasible  2  4      6
- 5: 145835.2854     13   feasible  2  2      4
- 6:  63608.8093     17   feasible  2  2      4
- 7:  29364.6917     22   feasible  3  2      5
- 8:   8776.3956     45 infeasible  8  2     10
- 9:   1353.8629    482 infeasible 15  0     15
-10:    698.2186   1611 infeasible 17  0     17
-11:    256.6772   5303 infeasible 17  0     17
-12:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 37728.7599367112, 213626.165975606 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0 11     11
- 2: 952666.4922      2   feasible  4 10     14
- 3: 484658.8307      6   feasible  2  4      6
- 4: 295118.6952      9   feasible  2  4      6
- 5: 213626.1660     11   feasible  2  2      4
- 6: 145835.2854     13   feasible  2  2      4
- 7:  63608.8093     17   feasible  2  2      4
- 8:  37728.7599     18   feasible  2  2      4
- 9:  29364.6917     22   feasible  3  2      5
-10:   8776.3956     45 infeasible  8  2     10
-11:   1353.8629    482 infeasible 15  0     15
-12:    698.2186   1611 infeasible 17  0     17
-13:    256.6772   5303 infeasible 17  0     17
-14:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 35196.9373685345, 248592.593404429 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0 11     11
- 2: 952666.4922      2   feasible  4 10     14
- 3: 484658.8307      6   feasible  2  4      6
- 4: 295118.6952      9   feasible  2  4      6
- 5: 248592.5934      9   feasible  2  4      6
- 6: 213626.1660     11   feasible  2  2      4
- 7: 145835.2854     13   feasible  2  2      4
- 8:  63608.8093     17   feasible  2  2      4
- 9:  37728.7599     18   feasible  2  2      4
-10:  35196.9374     20   feasible  2  2      4
-11:  29364.6917     22   feasible  3  2      5
-12:   8776.3956     45 infeasible  8  2     10
-13:   1353.8629    482 infeasible 15  0     15
-14:    698.2186   1611 infeasible 17  0     17
-15:    256.6772   5303 infeasible 17  0     17
-16:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
-Next = 32971.3659975659 mc.cores= 2 
-        penalty  peaks     status fp fn errors
- 1:         Inf      0   feasible  0 11     11
- 2: 952666.4922      2   feasible  4 10     14
- 3: 484658.8307      6   feasible  2  4      6
- 4: 295118.6952      9   feasible  2  4      6
- 5: 248592.5934      9   feasible  2  4      6
- 6: 213626.1660     11   feasible  2  2      4
- 7: 145835.2854     13   feasible  2  2      4
- 8:  63608.8093     17   feasible  2  2      4
- 9:  37728.7599     18   feasible  2  2      4
-10:  35196.9374     20   feasible  2  2      4
-11:  32971.3660     20   feasible  2  2      4
-12:  29364.6917     22   feasible  3  2      5
-13:   8776.3956     45 infeasible  8  2     10
-14:   1353.8629    482 infeasible 15  0     15
-15:    698.2186   1611 infeasible 17  0     17
-16:    256.6772   5303 infeasible 17  0     17
-17:      0.0000 188109 infeasible 19  0     19
-No fp/fn min in min(error) interval => refine limits of min(error) interval.
+       penalty  peaks fp fn errors
+1:      0.0000 188109 19  0     19
+2:    256.6772   5303 17  0     17
+3:    698.2186   1611 17  0     17
+4:   8776.3956     45  8  2     10
+5: 952666.4922      2  4 10     14
+6:         Inf      0  0 11     11
+6.590804 minutes elapsed / 5.000000 limit
+Target interval: 7.210717 11.890233 change: 0.662185 -1.876787
 Searching for /home/tdhock/PeakSegPipeline-test/input/samples/*/*/problems/*/target.tsv files for training.
-Found 3 target.tsv files for training.
+Found 2 target.tsv files for training.
 Feature matrix:
      log.quartile.100% log.data
-[1,]          3.761200 12.46767
-[2,]          4.110874 12.21546
-[3,]          4.189655 12.95923
+[1,]          4.110874 12.21546
+[2,]          4.189655 12.95923
 Target matrix:
-         [,1]     [,2]
-[1,] 10.87244 11.21385
-[2,] 16.68583      Inf
-[3,] 10.40339 12.42357
+          [,1]     [,2]
+[1,] 10.324790 11.93616
+[2,]  7.210717 11.89023
 Learned regularization parameter and weights:
-                          0
-(Intercept)       101.01769
-log.quartile.100%  14.01074
-log.data          -11.44335
+                           0
+(Intercept)       111.268536
+log.quartile.100% -18.527835
+log.data           -1.962508
 Train errors:
     status targets
-1: correct       3
+1: correct       2
 Writing model to /home/tdhock/PeakSegPipeline-test/input/model.RData 
-bash /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems.bed.sh 
-Predicting penalty=62504.7086281989 log(penalty)=11.0429971709379 based on 2 features.
-Writing /home/tdhock/PeakSegPipeline-test/input/samples/bcell/MS010302/problems/chr10:18024675-38818835/peaks.bed with 8 peaks.
-Predicting penalty=150315227.142943 log(penalty)=18.8282451612545 based on 2 features.
-Predicting penalty=91207.5883642426 log(penalty)=11.4208933783493 based on 2 features.
+Predicting penalty=68186.0467365162 log(penalty)=11.1299952295933 based on 2 features.
+Predicting penalty=3680.1802097383 log(penalty)=8.21071700000157 based on 2 features.
 Writing /home/tdhock/PeakSegPipeline-test/input/samples/Input/MS010302/problems/chr10:18024675-38818835/peaks.bed with 0 peaks.
-Writing /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/problems/chr10:18024675-38818835/peaks.bed with 14 peaks.
-22 total peaks form 13 overlapping peak clusters.
-Found 8 labeled regions with no peaks out of 19 total.
-Creating 21 joint segmentation problems for chr10:18024675-38818835
-   1 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756
-   2 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       6.101245     3      3
-1       6.101245       9.030399     1      1
-0       9.030399            Inf     0      0
-Writing target interval (9.03039938057949, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756/target.tsv
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-1           -Inf       13.64057     1      0
-0       13.64057            Inf     0      2
-Writing target interval (-Inf, 13.6405694164958) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954/target.tsv
-   3 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944
-   4 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
+Writing /home/tdhock/PeakSegPipeline-test/input/samples/kidney/MS002201/problems/chr10:18024675-38818835/peaks.bed with 65 peaks.
+65 total peaks form 65 overlapping peak clusters.
+Found 5 labeled regions with no peaks out of 19 total.
+Creating 70 joint segmentation problems for chr10:18024675-38818835
+   1 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32990873-33132211
+   2 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33132211-33156144
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33132211-33156144/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32990873-33132211/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.498605          2      2
+2:       5.498605       7.785429          1      1
+3:       7.785429            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.498605          2      2
+2:       5.498605       7.785429          1      1
+3:       7.785429            Inf          0      0
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       4.663355          2      2
+2:       4.663355       9.053152          1      1
+3:       9.053152            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       4.663355          2      2
+2:       4.663355       9.053152          1      1
+3:       9.053152            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       7.785429            Inf      0
+2:  group       7.785429            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32990873-33132211/target.tsv
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       9.053152            Inf      0
+2:  group       9.053152            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33132211-33156144/target.tsv
+   3 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33156144-33180464
+   4 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33457972-33485987
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33457972-33485987/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33156144-33180464/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       11.03558          1      0
+2:       11.03558            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       11.03558          1      0
+2:       11.03558            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf       11.03558      0
+2:  group           -Inf       11.03558      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33457972-33485987/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.086863          1      0
+2:       8.086863            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.086863          1      0
+2:       8.086863            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf            Inf      0
+2:  group           -Inf            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33156144-33180464/target.tsv
+   5 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33618486-33642930
+   6 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33700559-33974944
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33618486-33642930/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.297587          1      1
+2:       8.297587            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.297587          1      1
+2:       8.297587            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       8.297587            Inf      0
+2:  group       8.297587            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33618486-33642930/target.tsv
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33700559-33974944/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.372853          1      1
+2:       8.372853            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.372853          1      1
+2:       8.372853            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       8.372853            Inf      0
+2:  group       8.372853            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33700559-33974944/target.tsv
+   7 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002
+   8 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35287904-35303135
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35287904-35303135/segmentations.RData 
 Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-2           -Inf       6.478937     2      2
-1       6.478937       7.633145     1      1
-0       7.633145            Inf     0      0
-Writing target interval (7.63314462127198, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/target.tsv
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-2           -Inf       6.679695     2      2
-1       6.679695       8.810370     1      1
-0       8.810370            Inf     0      0
-Writing target interval (8.81037002201021, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944/target.tsv
-   5 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873
-   6 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873/segmentations.RData 
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       8.111331     3      0
-2       8.111331       9.506347     2      0
-1       9.506347      11.516778     1      0
-0      11.516778            Inf     0      0
-Writing target interval (-Inf, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479/target.tsv
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       8.017778     3      2
-2       8.017778      11.711186     2      0
-1      11.711186      12.667904     1      2
-0      12.667904            Inf     0      4
-Writing target interval (8.01777840113521, 11.711186281571) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873/target.tsv
-   7 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709
-   8 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709/segmentations.RData 
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-2           -Inf       10.29352     2      2
-1       10.29352       11.06572     1      1
-0       11.06572            Inf     0      0
-Writing target interval (11.0657235480211, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709/target.tsv
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       7.226001     3      1
-2       7.226001      11.943730     2      0
-1      11.943730      12.546866     1      1
-0      12.546866            Inf     0      2
-Writing target interval (7.2260010241537, 11.9437299759632) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236/target.tsv
-   9 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713
-  10 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       5.233272     3      3
-2       5.233272       6.543637     2      2
-1       6.543637       9.625961     1      1
-0       9.625961            Inf     0      0
-Writing target interval (9.62596095380266, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134/target.tsv
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-2           -Inf       11.30288     2      0
-1       11.30288       11.49536     1      2
-0       11.49536            Inf     0      4
-Writing target interval (-Inf, 11.3028823510011) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713/target.tsv
-  12 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115
-  11 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       5.643721     3      3
-2       5.643721       5.717941     2      2
-1       5.717941       7.429125     1      1
-0       7.429125            Inf     0      0
-Writing target interval (7.42912477054932, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485/target.tsv
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       7.356051     3      3
-2       7.356051      10.901488     2      2
-1      10.901488      11.734046     1      2
-0      11.734046            Inf     0      4
-Writing target interval (7.35605125551541, 11.734045765619) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115/target.tsv
-  13 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664
-  14 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.281107          2      2
+2:       6.281107       9.997147          1      1
+3:       9.997147            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.281107          2      2
+2:       6.281107       9.997147          1      1
+3:       9.997147            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       9.997147            Inf      0
+2:  group       9.997147            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35287904-35303135/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       4.783627          2      2
+2:       4.783627       7.730658          1      1
+3:       7.730658            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       4.783627          2      2
+2:       4.783627       7.730658          1      1
+3:       7.730658            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       7.730658            Inf      0
+2:  group       7.730658            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/target.tsv
+   9 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35307474-35336704
+  10 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35337315-35362580
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35337315-35362580/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35307474-35336704/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.899412          1      0
+2:       8.899412            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.899412          1      0
+2:       8.899412            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf       8.899412      0
+2:  group           -Inf       8.899412      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35337315-35362580/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.491373          2      1
+2:       5.491373       8.739038          1      0
+3:       8.739038            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.491373          2      1
+2:       5.491373       8.739038          1      0
+3:       8.739038            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       5.491373       8.739038      0
+2:  group       5.491373       8.739038      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35307474-35336704/target.tsv
+  11 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35362580-35391718
+  12 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38022122-38042838
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38022122-38042838/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35362580-35391718/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       7.305245          2      0
+2:       7.305245       8.390575          1      0
+3:       8.390575            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       7.305245          2      0
+2:       7.305245       8.390575          1      0
+3:       8.390575            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf            Inf      0
+2:  group           -Inf            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38022122-38042838/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.167176          2      2
+2:       6.167176      10.772417          1      1
+3:      10.772417            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.167176          2      2
+2:       6.167176      10.772417          1      1
+3:      10.772417            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       10.77242            Inf      0
+2:  group       10.77242            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35362580-35391718/target.tsv
+  13 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38042838-38076430
+  14 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38081566-38099938
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38081566-38099938/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38042838-38076430/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.963439          1      1
+2:       8.963439            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.963439          1      1
+2:       8.963439            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       8.963439            Inf      0
+2:  group       8.963439            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38081566-38099938/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf        7.91953          1      1
+2:        7.91953            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf        7.91953          1      1
+2:        7.91953            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample        7.91953            Inf      0
+2:  group        7.91953            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38042838-38076430/target.tsv
+  15 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38274983-38328082
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38274983-38328082/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       12.36149          1      0
+2:       12.36149            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       12.36149          1      0
+2:       12.36149            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf       12.36149      0
+2:  group           -Inf       12.36149      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38274983-38328082/target.tsv
+  16 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38363334-38383454
+  17 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38383454-38395652
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38383454-38395652/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38363334-38383454/segmentations.RData 
+Train error for samples:
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.994525          2      1
+2:       6.994525       9.211314          1      0
+3:       9.211314            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.428366          1      1
+2:       8.428366            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.994525          2      1
+2:       6.994525       9.211314          1      0
+3:       9.211314            Inf          0      1
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.428366          1      1
+2:       8.428366            Inf          0      0
+Target intervals of minimum error penalty values:
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       8.428366            Inf      0
+2:  group       8.428366            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38363334-38383454/target.tsv
+    model min.log.lambda max.log.lambda errors
+1: sample       6.994525       9.211314      0
+2:  group       6.994525       9.211314      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38383454-38395652/target.tsv
+  18 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38396093-38413226
+  19 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38414575-38442230
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38414575-38442230/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38396093-38413226/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.602844          2      2
+2:       5.602844       9.440477          1      1
+3:       9.440477            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.602844          2      2
+2:       5.602844       9.440477          1      1
+3:       9.440477            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       9.440477            Inf      0
+2:  group       9.440477            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38414575-38442230/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       10.70833          1      0
+2:       10.70833            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       10.70833          1      0
+2:       10.70833            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf       10.70833      0
+2:  group           -Inf       10.70833      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38396093-38413226/target.tsv
+  20 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38442230-38507228
+  21 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38625872-38645638
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38625872-38645638/segmentations.RDataWriting segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38442230-38507228/segmentations.RData 
+ 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.984532          2      0
+2:       6.984532       8.730049          1      0
+3:       8.730049            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.984532          2      0
+2:       6.984532       8.730049          1      0
+3:       8.730049            Inf          0      0
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.616618          1      2
+2:       8.616618            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.616618          1      2
+2:       8.616618            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf            Inf      0
+2:  group           -Inf            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38442230-38507228/target.tsv
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       8.616618            Inf      0
+2:  group       8.616618            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38625872-38645638/target.tsv
+  22 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38645638-38651882
+  23 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38722920-38740678
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38645638-38651882/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38722920-38740678/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       9.189528          1      0
+2:       9.189528            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       9.189528          1      0
+2:       9.189528            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample           -Inf       9.189528      0
+2:  group           -Inf       9.189528      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38645638-38651882/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       7.844070          2      1
+2:       7.844070       9.501095          1      0
+3:       9.501095            Inf          0      1
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       7.844070          2      1
+2:       7.844070       9.501095          1      0
+3:       9.501095            Inf          0      1
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample        7.84407       9.501095      0
+2:  group        7.84407       9.501095      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38722920-38740678/target.tsv
+  24 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38740678-38790607
+  25 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105
+FoundFound  22 samples to jointly segment.
+ samples to jointly segment.
 Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       3.911704     3      3
-1       3.911704       6.977961     1      1
-0       6.977961            Inf     0      0
-Writing target interval (6.97796061606466, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105/target.tsv
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-2           -Inf       6.499263     2      2
-1       6.499263       7.990081     1      1
-0       7.990081            Inf     0      0
-Writing target interval (7.99008115770948, Inf) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664/target.tsv
-  15 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357
-  16 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835
-Found 3 samples to jointly segment.
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38740678-38790607/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.220042          2      2
+2:       6.220042       6.385140          1      1
+3:       6.385140            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.220042          2      2
+2:       6.220042       6.385140          1      1
+3:       6.385140            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample        6.38514            Inf      0
+2:  group        6.38514            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105/target.tsv
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.196585          2      2
+2:       8.196585       8.681261          1      1
+3:       8.681261            Inf          0      0
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       8.196585          2      2
+2:       8.196585       8.681261          1      1
+3:       8.681261            Inf          0      0
+Target intervals of minimum error penalty values:
+    model min.log.lambda max.log.lambda errors
+1: sample       8.681261            Inf      0
+2:  group       8.681261            Inf      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38740678-38790607/target.tsv
+  26 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357
+  27 /   27 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
 Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357/segmentations.RData 
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-3           -Inf       5.319547     3      0
-2       5.319547       5.621588     2      1
-1       5.621588       6.158377     1      2
-0       6.158377            Inf     0      3
-Writing target interval (-Inf, 5.31954745536452) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/target.tsv
-Train error:
-  min.log.lambda max.log.lambda peaks errors
-2           -Inf       6.435252     2      1
-1       6.435252       7.589829     1      2
-0       7.589829            Inf     0      3
-Writing target interval (-Inf, 6.4352515668567) to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357/target.tsv
-$target
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/segmentations.RData 
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.454707          2      0
+2:       6.454707       7.583618          1      1
+3:       7.583618            Inf          0      2
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       6.454707          2      0
+2:       6.454707       7.583618          1      1
+3:       7.583618            Inf          0      2
+Train error for samples:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.314800          2      0
+2:       5.314800       6.157343          1      1
+3:       6.157343            Inf          0      2
+Train error for groups:
+   min.log.lambda max.log.lambda complexity errors
+1:           -Inf       5.314800          2      0
+2:       5.314800       6.157343          1      1
+3:       6.157343            Inf          0      2
+Target intervals of minimum error penalty values:
+Target intervals of minimum error penalty values:
+    model   min.log.lambda max.log.lambda  model errors
+1: sample           -Inf min.log.lambda       6.454707      0
+2:  group           -Inf max.log.lambda       6.454707      0
+ errors
+1: sample           -Inf         5.3148Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357/target.tsv
+      0
+2:  group           -Inf         5.3148      0
+Writing target intervals to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/target.tsv
+$sample.target
            [,1]      [,2]
- [1,]  9.030399       Inf
- [2,]      -Inf 13.640570
- [3,]  8.810370       Inf
- [4,]  7.633145       Inf
- [5,]  8.017778 11.711190
- [6,] 11.065720       Inf
- [7,]  7.226001 11.943730
- [8,]      -Inf 11.302880
- [9,]  9.625961       Inf
-[10,]  7.429125       Inf
-[11,]  7.356051 11.734050
-[12,]  7.990081       Inf
-[13,]  6.977961       Inf
-[14,]      -Inf  6.435252
-[15,]      -Inf  5.319547
+ [1,]  7.785429       Inf
+ [2,]  9.053152       Inf
+ [3,]      -Inf       Inf
+ [4,]      -Inf 11.035581
+ [5,]  8.297587       Inf
+ [6,]  8.372853       Inf
+ [7,]  7.730658       Inf
+ [8,]  9.997147       Inf
+ [9,]  5.491373  8.739038
+[10,]      -Inf  8.899412
+[11,] 10.772417       Inf
+[12,]      -Inf       Inf
+[13,]  7.919530       Inf
+[14,]  8.963439       Inf
+[15,]      -Inf 12.361491
+[16,]  8.428366       Inf
+[17,]  6.994525  9.211314
+[18,]      -Inf 10.708334
+[19,]  9.440477       Inf
+[20,]      -Inf       Inf
+[21,]  8.616618       Inf
+[22,]      -Inf  9.189528
+[23,]  7.844070  9.501095
+[24,]  8.681261       Inf
+[25,]  6.385140       Inf
+[26,]      -Inf  6.454707
+[27,]      -Inf  5.314800
+
+$group.target
+           [,1]      [,2]
+ [1,]  7.785429       Inf
+ [2,]  9.053152       Inf
+ [3,]      -Inf       Inf
+ [4,]      -Inf 11.035581
+ [5,]  8.297587       Inf
+ [6,]  8.372853       Inf
+ [7,]  7.730658       Inf
+ [8,]  9.997147       Inf
+ [9,]  5.491373  8.739038
+[10,]      -Inf  8.899412
+[11,] 10.772417       Inf
+[12,]      -Inf       Inf
+[13,]  7.919530       Inf
+[14,]  8.963439       Inf
+[15,]      -Inf 12.361491
+[16,]  8.428366       Inf
+[17,]  6.994525  9.211314
+[18,]      -Inf 10.708334
+[19,]  9.440477       Inf
+[20,]      -Inf       Inf
+[21,]  8.616618       Inf
+[22,]      -Inf  9.189528
+[23,]  7.844070  9.501095
+[24,]  8.681261       Inf
+[25,]  6.385140       Inf
+[26,]      -Inf  6.454707
+[27,]      -Inf  5.314800
 
 $features
       quartile.0% quartile.25% quartile.50% quartile.75% quartile.100%
- [1,]           0            4            9           14            58
- [2,]           0            5           10           22            80
- [3,]           0            3            6           11            44
- [4,]           0            1            4            7            35
- [5,]           0            7           18           32            95
- [6,]           0            2            6           12            52
- [7,]           0            6           19           36           124
- [8,]           0            5           11           29           102
- [9,]           0            3            7           12            44
-[10,]           0            2            5            9            34
-[11,]           0            7           16           29           100
-[12,]           0            2            4            8            34
-[13,]           0            3            4            8            25
-[14,]           2            5           20           29            47
-[15,]           2           17           24           35            48
-           mean        sd     mad   bases     sum loss.0peaks  loss.1peak
- [1,] 10.334318  7.512138  5.9304  335268 1154922  -2.6752316  -2.7303142
- [2,] 13.551875 12.325206  8.8956 1038660 4691930  -9.2765700 -11.4115452
- [3,]  7.251608  5.880529  5.9304  845970 2044881   0.4277471   0.4193003
- [4,]  5.301715  5.036610  4.4478  234549  414504   2.1171215   2.0959582
- [5,] 20.815319 16.075976 17.7912  401688 2787088 -18.5344985 -21.2454006
- [6,]  7.197191  7.284967  5.9304  396225  950569   0.7147214   0.7147214
- [7,] 23.045022 19.729018 20.7564  262872 2019297 -24.0439990 -28.4923505
- [8,] 18.567765 17.946892 11.8608  139431  862974 -16.0041932 -19.7176262
- [9,]  8.422575  7.209406  7.4130   85263  239378  -0.3477422  -1.0282253
-[10,]  5.364462  5.102964  4.4478  149703  267692   1.7220506   1.6778577
-[11,] 18.791326 14.608675 14.8260  346890 2172841 -16.4153948 -17.7187008
-[12,]  5.681231  5.151988  2.9652  118647  224687   1.4097210   1.3719983
-[13,]  5.632579  5.055912  2.9652   19890   37344   0.7375196   0.5200653
-[14,] 18.321244 12.705569 16.3086    3474   21216 -17.0903369 -19.2224056
-[15,] 26.202174 11.365449 10.3782    1380   12053 -30.7695429 -32.7455808
-        loss.diff log+1.quartile.0% log+1.quartile.25% log+1.quartile.50%
- [1,] 0.055082659          0.000000          2.4849066           4.094345
- [2,] 2.134975259          0.000000          2.7725887           4.143135
- [3,] 0.008446744          0.000000          1.7917595           3.178054
- [4,] 0.021163271          0.000000          0.6931472           2.484907
- [5,] 2.710902036          0.000000          3.4657359           5.442418
- [6,] 0.000000000          0.000000          1.3862944           3.295837
- [7,] 4.448351480          0.000000          3.1780538           5.575949
- [8,] 3.713433036          0.000000          2.8903718           4.499810
- [9,] 0.680483058          0.000000          2.0794415           3.583519
-[10,] 0.044192842          0.000000          1.3862944           2.890372
-[11,] 1.303306068          0.000000          3.4011974           5.192957
-[12,] 0.037722707          0.000000          1.3862944           2.197225
-[13,] 0.217454320          0.000000          1.7917595           2.197225
-[14,] 2.132068765          1.386294          2.3025851           5.375278
-[15,] 1.976037956          1.386294          4.9698133           6.003887
+ [1,]           0            3            6           10            39
+ [2,]           0            5            7           13            32
+ [3,]           0            3            6           11            31
+ [4,]           0            6           16           25            57
+ [5,]           0            2            5           10            50
+ [6,]           0            3            5            9            31
+ [7,]           0            1            3            5            24
+ [8,]           0            8           13           24            52
+ [9,]           1           15           20           28            57
+[10,]           0           13           18           25            52
+[11,]           0            3            7           15            39
+[12,]           0            1            3            4            18
+[13,]           0            2            5            9            28
+[14,]           0            4            7           11            33
+[15,]           0            3           10           24            82
+[16,]           0            1            4            7            22
+[17,]           0           11           17           24            53
+[18,]           0            4            7           17            61
+[19,]           0            2            4            8            29
+[20,]           0            1            3            6            28
+[21,]           0            1            3            7            29
+[22,]           0           12           18           24            44
+[23,]           0            7           13           18            46
+[24,]           0            1            2            5            27
+[25,]           0            2            2            5            16
+[26,]           1            1            9           13            20
+[27,]           1           12           16           24            32
+           mean        sd     mad  bases     sum loss.0peaks   loss.1peak
+ [1,]  7.063038  5.119672  4.4478 142422  502966  -1.7996707  -1.83092240
+ [2,]  8.384490  5.623962  5.9304  47866  200666  -3.8791389  -4.23774800
+ [3,]  7.511965  5.020206  4.4478  48640  182691  -2.6312227  -2.80327005
+ [4,] 16.639229 11.637466 13.3434  56030  466148 -22.7638654 -24.95640793
+ [5,]  6.672230  7.283853  4.4478  48888  163096  -1.7196298  -1.88296688
+ [6,]  5.657583  4.304249  4.4478 548770 1552356  -0.3076492  -0.30764917
+ [7,]  3.830679  3.506995  2.9652 156366  299494   1.2593598   1.25935982
+ [8,] 15.921148 10.263988  8.8956  30462  242495 -19.7156100 -21.13625260
+ [9,] 21.471365  9.519627 10.3782  58460  627608 -31.6730548 -31.95067225
+[10,] 19.362755  8.225931  7.4130  50530  489200 -26.8373353 -27.12907865
+[11,]  8.904352  7.513552  7.4130  58276  259455  -4.8988602  -6.38660235
+[12,]  3.107943  3.200762  2.9652  41318   64207   1.5171004   1.47012974
+[13,]  5.901675  4.632154  4.4478  67002  197712  -0.4733933  -0.54052100
+[14,]  8.073645  6.101952  4.4478  36744  148329  -3.4206894  -3.80214336
+[15,] 14.276936 13.398569 11.8608 106198  758091 -15.7404069 -19.85550206
+[16,]  4.608350  4.009066  2.9652  40240   92720   0.7482056   0.53847628
+[17,] 18.211920  9.819705  8.8956  24396  222149 -26.6479755 -27.58559235
+[18,] 10.964571 10.575633  7.4130  34266  187856  -7.2342454  -9.46668034
+[19,]  5.446791  4.712834  4.4478  55310  150631  -0.1152239  -0.53320254
+[20,]  3.884781  3.631771  2.9652 129996  252503   1.2131319   1.10964088
+[21,]  4.478094  4.093936  2.9652  39532   88514   0.8250239   0.80762032
+[22,] 17.300321  9.167490  8.8956  12460  107781 -21.0240943 -22.46584538
+[23,] 13.201261  8.132117  8.8956  35516  234428 -13.9777559 -14.79883563
+[24,]  3.675059  3.838097  1.4826  99858  183492   0.9636002   0.92999313
+[25,]  3.560633  3.131928  1.4826  13260   23607   0.2171849   0.06752974
+[26,]  7.806563  5.975353  7.4130   2316    9040  -4.2220892  -6.35415795
+[27,] 17.891304  7.461776  5.9304    920    8230 -22.4249177 -23.73404631
+       loss.diff log+1.quartile.0% log+1.quartile.25% log+1.quartile.50%
+ [1,] 0.03125171         0.0000000          1.7917595           2.708050
+ [2,] 0.35860915         0.0000000          2.4849066           2.890372
+ [3,] 0.17204738         0.0000000          1.7917595           2.708050
+ [4,] 2.19254257         0.0000000          2.4849066           3.806662
+ [5,] 0.16333713         0.0000000          1.3862944           2.484907
+ [6,] 0.00000000         0.0000000          1.7917595           2.484907
+ [7,] 0.00000000         0.0000000          0.6931472           1.791759
+ [8,] 1.42064261         0.0000000          2.7725887           3.583519
+ [9,] 0.27761748         0.6931472          3.7376696           4.043051
+[10,] 0.29174331         0.0000000          3.2580965           3.931826
+[11,] 1.48774216         0.0000000          1.7917595           2.890372
+[12,] 0.04697062         0.0000000          0.6931472           1.791759
+[13,] 0.06712772         0.0000000          1.3862944           2.484907
+[14,] 0.38145394         0.0000000          2.0794415           2.890372
+[15,] 4.11509520         0.0000000          1.7917595           3.295837
+[16,] 0.20972931         0.0000000          0.6931472           2.197225
+[17,] 0.93761685         0.0000000          3.0910425           3.871201
+[18,] 2.23243498         0.0000000          2.1972246           2.890372
+[19,] 0.41797867         0.0000000          1.3862944           2.197225
+[20,] 0.10349098         0.0000000          0.6931472           1.791759
+[21,] 0.01740356         0.0000000          0.6931472           1.791759
+[22,] 1.44175107         0.0000000          3.4965076           3.931826
+[23,] 0.82107976         0.0000000          2.0794415           3.258097
+[24,] 0.03360710         0.0000000          0.6931472           1.098612
+[25,] 0.14965519         0.0000000          1.0986123           1.098612
+[26,] 2.13206876         0.6931472          0.6931472           2.890372
+[27,] 1.30912864         0.6931472          3.1780538           3.806662
       log+1.quartile.75% log+1.quartile.100% log+1.mean log+1.sd log+1.mad
- [1,]           5.164786            9.021598   4.424635 3.736963  3.196169
- [2,]           5.768321            9.423514   4.589763 4.362436  3.754530
- [3,]           4.499810            8.222554   3.613659 3.234251  3.196169
- [4,]           3.583519            7.608871   3.039743 2.953231  2.727919
- [5,]           6.951772           10.160917   5.833506 5.220909  5.276923
- [6,]           4.828314            8.676758   3.668108 3.681012  3.196169
- [7,]           7.244228           10.799106   6.130699 5.700147  5.593268
- [8,]           6.813445           10.268547   5.695834 5.511338  4.540436
- [9,]           4.828314            8.201934   4.001936 3.654608  3.664419
-[10,]           4.094345            7.428333   3.015249 2.957772  2.727919
-[11,]           6.745236           10.040289   5.577747 5.008330  4.896608
-[12,]           3.688879            7.521859   3.050741 2.979502  1.818613
-[13,]           3.178054            6.579251   2.868407 2.854738  1.818613
-[14,]           6.416732            7.896553   5.302248 4.650080  5.137314
-[15,]           7.375256            8.313852   6.463214 4.669130  4.299730
+ [1,]           3.555348            6.025866   2.984066 2.524633 2.2868627
+ [2,]           3.988984            5.634790   3.239032 2.634643 2.7551126
+ [3,]           3.737670            5.583496   3.080286 2.492189 2.2868627
+ [4,]           4.700480            6.445720   3.945540 3.473849 3.4634903
+ [5,]           3.555348            6.173786   2.869776 2.931150 2.2868627
+ [6,]           3.401197            5.583496   2.657561 2.287397 2.2868627
+ [7,]           2.484907            5.123964   2.135106 2.025163 1.8186128
+ [8,]           4.653960            6.222576   3.923253 3.316814 3.0390845
+ [9,]           4.969813            6.445720   4.375598 3.309343 3.5073344
+[10,]           4.700480            6.222576   4.148754 3.062938 2.8452239
+[11,]           4.094345            5.852202   3.217662 2.939958 2.8452239
+[12,]           2.197225            4.595120   1.848293 1.908768 1.8186128
+[13,]           3.401197            5.411646   2.730589 2.390231 2.2868627
+[14,]           3.688879            5.620401   3.132446 2.736317 2.2868627
+[15,]           4.653960            7.037906   3.808235 3.652500 3.3410056
+[16,]           2.995732            4.962845   2.390360 2.194826 1.8186128
+[17,]           4.653960            6.352629   4.130660 3.297069 3.0390845
+[18,]           4.356709            6.530878   3.609166 3.440267 3.0727682
+[19,]           3.218876            5.429346   2.621505 2.403352 2.2868627
+[20,]           2.708050            5.411646   2.140461 2.069034 1.8186128
+[21,]           2.995732            5.429346   2.347633 2.226347 1.8186128
+[22,]           4.653960            5.953243   4.097665 3.188124 3.0390845
+[23,]           3.931826            6.068426   3.468628 2.986410 3.0390845
+[24,]           2.302585            5.347108   2.009486 2.139376 0.9093064
+[25,]           1.791759            4.276666   1.746096 1.781790 0.9093064
+[26,]           3.583519            4.564348   2.858625 2.604943 2.8452239
+[27,]           4.890349            5.480639   4.232032 3.079146 2.6045183
       log+1.bases log+1.sum log+1.loss.0peaks log+1.loss.1peak log+1.loss.diff
- [1,]    34.87225  38.49959               NaN              NaN     0.054210886
- [2,]    38.26450  41.96624               NaN              NaN     1.142621282
- [3,]    37.64889  40.14977        -0.3117402      -0.32838493     0.008428953
- [4,]    33.80046  35.47489         1.5901790       1.57872184     0.020942439
- [5,]    35.41448  40.68850               NaN              NaN     1.671081646
- [6,]    35.37340  37.99378         0.6329251       0.63292512     0.000000000
- [7,]    34.14246  39.77262               NaN              NaN     2.322483706
- [8,]    32.24020  37.38771               NaN              NaN     2.122911659
- [9,]    30.76476  33.84482        -0.5280489      -1.91721997     0.573471893
-[10,]    32.45345  34.03976         1.3187848       1.29114299     0.043841072
-[11,]    34.97448  39.94641               NaN              NaN     0.984437479
-[12,]    31.75596  33.29965         1.0408369       1.00353887     0.037189763
-[13,]    26.39853  27.28543         0.2989490      -0.08317582     0.205061705
-[14,]    21.16594  25.67234               NaN              NaN     1.395949793
-[15,]    18.40019  24.42362               NaN              NaN     1.495124438
+ [1,]    22.34683  24.80683               NaN              NaN      0.03094547
+ [2,]    20.16611  22.94639               NaN              NaN      0.31362840
+ [3,]    20.19819  22.78233               NaN              NaN      0.16322853
+ [4,]    20.48106  24.00928               NaN              NaN      1.18005623
+ [5,]    20.20836  22.50697               NaN              NaN      0.15129271
+ [6,]    25.04458  27.07324        -0.8698988       -0.8698988      0.00000000
+ [7,]    22.53364  23.82211         0.9708067        0.9708067      0.00000000
+ [8,]    19.26231  22.77803               NaN              NaN      0.92742848
+ [9,]    20.56597  24.60925               NaN              NaN      0.25766788
+[10,]    20.27443  24.03539               NaN              NaN      0.26312431
+[11,]    20.55967  23.27201               NaN              NaN      0.93017844
+[12,]    19.87191  20.67882         1.1123463        1.0812211      0.04590087
+[13,]    20.83872  22.97169        -0.9832407       -1.1453887      0.06598746
+[14,]    19.63727  22.26594               NaN              NaN      0.32313652
+[15,]    21.75986  25.15414               NaN              NaN      1.66666278
+[16,]    19.81904  21.48840         0.6355505        0.4720343      0.19445434
+[17,]    18.81822  22.57945               NaN              NaN      0.71065625
+[18,]    19.49764  22.71525               NaN              NaN      1.20547664
+[19,]    20.45520  22.44434        -0.2665201       -1.3762923      0.35592026
+[20,]    22.16425  23.45032         0.9227297        0.8620177      0.09996432
+[21,]    19.78354  21.38945         0.6814249        0.6676974      0.01725385
+[22,]    17.47458  21.20960               NaN              NaN      0.93403993
+[23,]    19.56930  22.45355               NaN              NaN      0.65675684
+[24,]    21.63675  22.66078         0.7158985        0.6847228      0.03305472
+[25,]    17.59902  17.75750        -0.1199815       -0.4564865      0.13946207
+[26,]    14.11063  16.26504               NaN              NaN      1.39594979
+[27,]    12.26680  16.17457               NaN              NaN      0.98415324
       log.quartile.0% log.quartile.25% log.quartile.50% log.quartile.75%
- [1,]            -Inf        0.6931472        3.1780538         4.564348
- [2,]            -Inf        1.0986123        3.1780538         5.192957
- [3,]            -Inf             -Inf        1.7917595         3.688879
- [4,]            -Inf             -Inf        0.6931472         2.484907
- [5,]            -Inf        2.1972246        4.7874917         6.579251
- [6,]            -Inf             -Inf        2.0794415         4.158883
- [7,]            -Inf        1.7917595        4.9416424         6.895683
- [8,]            -Inf        1.3862944        3.6888795         6.436150
- [9,]            -Inf        0.0000000        2.4849066         4.158883
-[10,]            -Inf             -Inf        1.3862944         3.178054
-[11,]            -Inf        2.0794415        4.4998097         6.356108
-[12,]            -Inf             -Inf             -Inf         2.484907
-[13,]            -Inf             -Inf             -Inf             -Inf
-[14,]            -Inf             -Inf        4.4773368         5.863631
-[15,]            -Inf        4.0073332        5.4116461         7.080026
-      log.quartile.100%  log.mean   log.sd  log.mad log.bases  log.sum
- [1,]          8.868695 3.6273615 2.705791 1.874539  34.87222 38.49958
- [2,]          9.269364 3.7017492 3.390894 2.567686  38.26449 41.96624
- [3,]          8.020270 2.5008815 1.970200 1.874539  37.64888 40.14976
- [4,]          7.360740 1.6744446 1.546809 1.181392  33.80042 35.47487
- [5,]         10.044987 5.2740394 4.538240 4.513596  35.41446 40.68850
- [6,]          8.502689 2.6203942 2.631056 1.874539  35.37338 37.99377
- [7,]         10.699913 5.6301866 5.105655 4.870271  34.14243 39.77262
- [8,]         10.149722 5.1475551 4.886528 3.666299  32.24014 37.38769
- [9,]          7.996317 3.0801287 2.590483 2.567686  30.76465 33.84478
-[10,]          7.154615 1.5863372 1.534892 1.181392  32.45339 34.03973
-[11,]          9.910960 4.9719476 4.282561 4.071764  34.97445 39.94640
-[12,]          7.265430 1.5437139 1.572070     -Inf  31.75589 33.29960
-[13,]          6.204558 0.8868137 1.246926     -Inf  26.39808 27.28489
-[14,]          7.613325 4.5081297 3.786850 4.359446  21.16335 25.67148
-[15,]          8.105308 6.0289009 3.948030 3.378616  18.39368 24.42258
+ [1,]            -Inf        0.6931472        2.0794415         3.178054
+ [2,]            -Inf        1.7917595        2.3025851         3.688879
+ [3,]            -Inf        0.6931472        2.0794415         3.401197
+ [4,]            -Inf        1.6094379        3.3322045         4.430817
+ [5,]            -Inf        0.0000000        1.7917595         3.178054
+ [6,]            -Inf        0.6931472        1.7917595         2.995732
+ [7,]            -Inf             -Inf        0.6931472         1.791759
+ [8,]            -Inf        1.9459101        3.0910425         4.382027
+ [9,]            -Inf        3.2580965        3.5835189         4.744932
+[10,]            -Inf        2.4849066        3.4657359         4.430817
+[11,]            -Inf        0.6931472        2.3025851         3.784190
+[12,]            -Inf             -Inf        0.6931472         1.386294
+[13,]            -Inf        0.0000000        1.7917595         2.995732
+[14,]            -Inf        1.0986123        2.3025851         3.332205
+[15,]            -Inf        0.6931472        2.7725887         4.382027
+[16,]            -Inf             -Inf        1.3862944         2.484907
+[17,]            -Inf        2.3025851        3.4011974         4.382027
+[18,]            -Inf        1.3862944        2.3025851         4.094345
+[19,]            -Inf        0.0000000        1.3862944         2.772589
+[20,]            -Inf             -Inf        0.6931472         2.079442
+[21,]            -Inf             -Inf        0.6931472         2.484907
+[22,]            -Inf        2.9957323        3.4657359         4.382027
+[23,]            -Inf             -Inf        2.4849066         3.465736
+[24,]            -Inf             -Inf             -Inf         1.386294
+[25,]            -Inf             -Inf             -Inf             -Inf
+[26,]            -Inf             -Inf        2.0794415         3.091042
+[27,]            -Inf        2.3978953        3.3322045         4.682131
+      log.quartile.100%  log.mean    log.sd   log.mad log.bases  log.sum
+ [1,]          5.924256 2.4600148 1.8510717 1.4807418  22.34681 24.80682
+ [2,]          5.509388 2.7803418 1.9898421 2.1738890  20.16603 22.94637
+ [3,]          5.455321 2.5841980 1.8029472 1.4807418  20.19811 22.78231
+ [4,]          6.349139 3.5282714 2.9767127 2.8670361  20.48099 24.00926
+ [5,]          6.061457 2.2986609 2.3480679 1.4807418  20.20828 22.50694
+ [6,]          5.455321 2.0286584 1.5140309 1.4807418  25.04458 27.07323
+ [7,]          4.962845 1.2884777 1.1217928 0.7875946  22.53362 23.82209
+ [8,]          6.111467 3.5158200 2.7916793 2.3970325  19.26218 22.77800
+ [9,]          6.349139 4.0433319 2.8242028 3.0901797  20.56590 24.60923
+[10,]          6.111467 3.7610204 2.4985126 2.1738890  20.27435 24.03537
+[11,]          5.730100 2.7123961 2.3419500 2.1738890  20.55960 23.27199
+[12,]          4.382027 0.8069364 0.9337428 0.7875946  19.87181 20.67875
+[13,]          5.273000 2.1330113 1.6646578 1.4807418  20.83866 22.97167
+[14,]          5.488938 2.6287441 2.1196357 1.4807418  19.63717 22.26591
+[15,]          6.962243 3.3943034 3.1852114 2.7335048  21.75983 25.15413
+[16,]          4.787492 1.6694181 1.3786087 0.7875946  19.81894 21.48836
+[17,]          6.253829 3.7613639 2.7858495 2.3970325  18.81805 22.57942
+[18,]          6.436150 3.2177020 2.9765310 2.5793541  19.49752 22.71523
+[19,]          5.288267 1.9891906 1.6766011 1.4807418  20.45512 22.44431
+[20,]          5.273000 1.2860799 1.1894895 0.7875946  22.16422 23.45030
+[21,]          5.288267 1.6059697 1.4283997 0.7875946  19.78344 21.38941
+[22,]          5.828946 3.7352675 2.6444294 2.3970325  17.47426 21.20953
+[23,]          5.953243 2.8843219 2.3685885 2.3970325  19.56918 22.45350
+[24,]          5.204007 1.0240417 1.2963804      -Inf  21.63671 22.66076
+[25,]          4.007333 0.1583256 0.5925280      -Inf  17.59872 17.75705
+[26,]          4.317488 2.1553572 1.8802431 2.1738890  14.10890 16.26426
+[27,]          5.332719 3.9113367 2.5861121 1.8862069  12.26245 16.17379
       log.loss.0peaks log.loss.1peak log.loss.diff log.log.quartile.0%
- [1,]             NaN            NaN    -13.121805                 NaN
- [2,]             NaN            NaN          -Inf                 NaN
- [3,]             NaN            NaN          -Inf                 NaN
- [4,]       -1.119137      -1.144119          -Inf                 NaN
- [5,]             NaN            NaN     -3.065502                 NaN
- [6,]       -4.513888      -4.513888          -Inf                 NaN
- [7,]             NaN            NaN     -2.032764                 NaN
- [8,]             NaN            NaN     -1.943355                 NaN
- [9,]             NaN            NaN     -6.141833                 NaN
-[10,]       -2.057004      -2.146129    -12.789560                 NaN
-[11,]             NaN            NaN     -4.248862                 NaN
-[12,]             NaN            NaN          -Inf                 NaN
-[13,]             NaN            NaN          -Inf                 NaN
+ [1,]             NaN            NaN   -8.63625957                 NaN
+ [2,]             NaN            NaN   -4.62823402                 NaN
+ [3,]             NaN            NaN   -5.24794213                 NaN
+ [4,]             NaN            NaN   -2.78038499                 NaN
+ [5,]             NaN            NaN          -Inf                 NaN
+ [6,]             NaN            NaN          -Inf                 NaN
+ [7,]      -0.9657083     -0.9657083          -Inf                 NaN
+ [8,]             NaN            NaN   -2.23159193                 NaN
+ [9,]             NaN            NaN   -4.11711024                 NaN
+[10,]             NaN            NaN   -4.68365881                 NaN
+[11,]             NaN            NaN   -3.05295206                 NaN
+[12,]      -0.6455273     -0.7378357          -Inf                 NaN
+[13,]             NaN            NaN   -6.82562338                 NaN
 [14,]             NaN            NaN          -Inf                 NaN
-[15,]             NaN            NaN     -1.409085                 NaN
+[15,]             NaN            NaN   -1.71828076                 NaN
+[16,]      -1.9671447     -2.7368186   -5.31470855                 NaN
+[17,]             NaN            NaN   -2.32575486                 NaN
+[18,]             NaN            NaN   -2.24511934                 NaN
+[19,]             NaN            NaN   -4.65488124                 NaN
+[20,]      -1.1939646     -1.3536616   -6.41275441                 NaN
+[21,]      -1.8860583     -1.9510673          -Inf                 NaN
+[22,]             NaN            NaN   -2.27285100                 NaN
+[23,]             NaN            NaN   -2.23074928                 NaN
+[24,]      -2.4958792     -2.9331560          -Inf                 NaN
+[25,]             NaN            NaN          -Inf                 NaN
+[26,]             NaN            NaN   -0.09789951                 NaN
+[27,]             NaN            NaN   -1.00398399                 NaN
       log.log.quartile.25% log.log.quartile.50% log.log.quartile.75%
- [1,]                 -Inf           0.05416917           1.23646660
- [2,]                 -Inf          -0.14982776           1.41691098
- [3,]                  NaN                 -Inf           0.43600633
- [4,]                  NaN                 -Inf          -0.63897801
- [5,]                 -Inf           1.05071761           2.22205184
- [6,]                  NaN          -1.09953876           0.97990278
- [7,]                 -Inf           1.13324934           2.34849129
- [8,]                 -Inf           0.43600633           2.17880809
- [9,]                 -Inf          -0.63897801           0.97990278
-[10,]                  NaN                 -Inf           0.05416917
-[11,]                 -Inf           0.89656708           2.13361071
-[12,]                  NaN                  NaN                 -Inf
-[13,]                  NaN                  NaN                  NaN
-[14,]                  NaN                 -Inf           1.52785990
-[15,]                 -Inf           1.33600823           2.51917459
-      log.log.quartile.100% log.log.mean  log.log.sd log.log.mad log.log.bases
- [1,]              3.249838   0.51836032 -0.36359340 -1.78046739      7.359235
- [2,]              3.330824   0.17248830 -0.19297187 -1.28717306      7.637730
- [3,]              2.945263  -0.76733808 -1.37412564 -1.78046739      7.589073
- [4,]              2.691122  -1.85906196 -2.01662967 -2.79575688      7.265583
- [5,]              3.592719   1.44676893  0.93795481  0.49477180      7.405523
- [6,]              3.118712  -0.41249106 -0.43510428 -1.78046739      7.402041
- [7,]              3.770862   1.68371142  1.30083449  0.66837309      7.295786
- [8,]              3.607498   1.46468872  1.16661506  0.04513789      7.123800
- [9,]              2.932205   0.06200305 -0.49962906 -0.76517789      6.983262
-[10,]              2.585913  -3.08235282 -2.26356536 -2.79575688      7.143578
-[11,]              3.528554   1.25783345  0.76520574  0.25034364      7.368017
-[12,]              2.650563          NaN -2.17481772         NaN      7.078398
-[13,]              2.137671          NaN         NaN         NaN      6.524037
-[14,]              2.664774   0.23438949  0.06348504  0.42661651      5.860976
-[15,]              2.949763   1.94888310  0.79405775 -0.13113498      5.440184
+ [1,]                 -Inf          -0.03987866           0.90983234
+ [2,]           -0.2724651           0.10937207           1.20798436
+ [3,]                 -Inf          -0.03987866           1.05908308
+ [4,]                 -Inf           0.60390886           1.43997831
+ [5,]                 -Inf          -0.27246509           0.90983234
+ [6,]                 -Inf          -0.27246509           0.80251926
+ [7,]                  NaN                 -Inf          -0.27246509
+ [8,]                 -Inf           0.50807846           1.42382296
+ [9,]            0.5754258           0.69487221           1.61867180
+[10,]                 -Inf           0.65326852           1.43997831
+[11,]                 -Inf           0.10937207           1.20122564
+[12,]                  NaN                 -Inf          -0.73302584
+[13,]                 -Inf          -0.27246509           0.80251926
+[14,]                 -Inf           0.10937207           0.99236407
+[15,]                 -Inf           0.36558645           1.42382296
+[16,]                  NaN          -0.73302584           0.42068209
+[17,]                 -Inf           0.62971597           1.42382296
+[18,]           -0.7330258           0.10937207           1.38612009
+[19,]                 -Inf          -0.73302584           0.65326852
+[20,]                  NaN                 -Inf          -0.03987866
+[21,]                  NaN                 -Inf           0.42068209
+[22,]            0.4675195           0.65326852           1.42382296
+[23,]                  NaN                 -Inf           0.65326852
+[24,]                  NaN                  NaN                 -Inf
+[25,]                  NaN                  NaN                  NaN
+[26,]                  NaN                 -Inf           0.50807846
+[27,]                 -Inf           0.60390886           1.64458321
+      log.log.quartile.100% log.log.mean   log.log.sd log.log.mad log.log.bases
+ [1,]              2.169920   0.37073778 -0.189148817 -0.84854843      4.827072
+ [2,]              2.021857   0.61258796 -0.093307017  0.16674107      4.621704
+ [3,]              2.003324   0.47397327 -0.255257971 -0.84854843      4.624884
+ [4,]              2.272770   0.83966792  0.481438913 -0.02639040      4.652700
+ [5,]              2.173027   0.18891684  0.123891823 -0.84854843      4.625890
+ [6,]              2.003324  -0.02287248 -0.590350756 -0.84854843      5.055020
+ [7,]              1.816530  -0.90705816 -1.161001441 -1.86383792      4.843722
+ [8,]              2.186586   0.87024526  0.357372934 -0.23715548      4.529992
+ [9,]              2.272770   1.19301192  0.520522531  0.77813402      4.660975
+[10,]              2.186586   0.97478497  0.192557842 -0.35525410      4.632419
+[11,]              2.078225   0.43961393  0.048958130 -0.35525410      4.660361
+[12,]              1.566132  -2.44000350 -1.554852180 -1.86383792      4.592310
+[13,]              1.938168   0.10084528 -0.389136372 -0.84854843      4.687326
+[14,]              2.003100   0.44530864  0.009798839 -0.84854843      4.568554
+[15,]              2.452400   0.83027225  0.615843992 -0.08189306      4.773837
+[16,]              1.744268  -0.36138323 -0.770239443 -1.86383792      4.586982
+[17,]              2.247261   1.03160975  0.416535652 -0.23715548      4.483339
+[18,]              2.295504   0.87432801  0.609356681  0.48376252      4.554281
+[19,]              1.935977  -0.02571161 -0.408227854 -0.84854843      4.650172
+[20,]              1.938168  -0.99034110 -1.049645107 -1.86383792      4.810665
+[21,]              1.935977  -0.44840250 -0.681695405 -1.86383792      4.583396
+[22,]              2.094299   1.04732101  0.277781683 -0.23715548      4.335164
+[23,]              2.143044   0.04903514 -0.069253884 -0.23715548      4.561618
+[24,]              1.912361  -2.76321381 -0.884639081         NaN      4.762489
+[25,]              1.350476          NaN          NaN         NaN      4.349358
+[26,]              1.472114  -0.62120489 -0.581840309 -0.35525410      3.907317
+[27,]              1.929982   1.19861662  0.485163847 -0.53152697      3.626790
       log.log.sum log.log.loss.0peaks log.log.loss.1peak log.log.loss.diff
- [1,]    7.655624                 NaN                NaN               NaN
- [2,]    7.910948                 NaN                NaN               NaN
- [3,]    7.781202                 NaN                NaN               NaN
- [4,]    7.410397                 NaN                NaN               NaN
- [5,]    7.818620                 NaN                NaN               NaN
- [6,]    7.616399                 NaN                NaN               NaN
- [7,]    7.750357                 NaN                NaN               NaN
- [8,]    7.565745                 NaN                NaN               NaN
- [9,]    7.269382                 NaN                NaN               NaN
-[10,]    7.285446                 NaN                NaN               NaN
-[11,]    7.763440                 NaN                NaN               NaN
-[12,]    7.217256                 NaN                NaN               NaN
-[13,]    6.606525                 NaN                NaN               NaN
-[14,]    6.423641                 NaN                NaN               NaN
-[15,]    6.282741                 NaN                NaN               NaN
+ [1,]    5.035526                 NaN                NaN               NaN
+ [2,]    4.879361                 NaN                NaN               NaN
+ [3,]    4.865187                 NaN                NaN               NaN
+ [4,]    4.965042                 NaN                NaN               NaN
+ [5,]    4.840460                 NaN                NaN               NaN
+ [6,]    5.210516                 NaN                NaN               NaN
+ [7,]    4.954853                 NaN                NaN               NaN
+ [8,]    4.859863                 NaN                NaN               NaN
+ [9,]    5.014717                 NaN                NaN               NaN
+[10,]    4.966607                 NaN                NaN               NaN
+[11,]    4.906084                 NaN                NaN               NaN
+[12,]    4.671211                 NaN                NaN               NaN
+[13,]    4.881992                 NaN                NaN               NaN
+[14,]    4.818474                 NaN                NaN               NaN
+[15,]    5.060036                 NaN                NaN               NaN
+[16,]    4.748728                 NaN                NaN               NaN
+[17,]    4.842028                 NaN                NaN               NaN
+[18,]    4.858294                 NaN                NaN               NaN
+[19,]    4.835664                 NaN                NaN               NaN
+[20,]    4.923167                 NaN                NaN               NaN
+[21,]    4.739444                 NaN                NaN               NaN
+[22,]    4.716917                 NaN                NaN               NaN
+[23,]    4.828397                 NaN                NaN               NaN
+[24,]    4.853423                 NaN                NaN               NaN
+[25,]    4.352306                 NaN                NaN               NaN
+[26,]    4.182163                 NaN                NaN               NaN
+[27,]    4.172674                 NaN                NaN               NaN
 
-   1 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756
-Skipping since target.tsv exists.
-   2 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954
-Skipping since target.tsv exists.
-   3 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944
-Skipping since target.tsv exists.
-   4 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002
-Skipping since target.tsv exists.
-   5 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873
-Skipping since target.tsv exists.
-   6 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479
-Skipping since target.tsv exists.
-   7 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709
-Skipping since target.tsv exists.
-   8 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236
-Skipping since target.tsv exists.
-  10 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134
-Skipping since target.tsv exists.
-   9 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713
-Skipping since target.tsv exists.
-  11 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485
-  12 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115
-Skipping since target.tsv exists.
-Skipping since target.tsv exists.
-  13 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664
-Skipping since target.tsv exists.
-  14 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105
-Skipping since target.tsv exists.
-  15 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357
-Skipping since target.tsv exists.
-  16 /   16 labeled joint problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835
-Skipping since target.tsv exists.
-Training using 15 finite targets.
-Loading required namespace: future
-Loading required namespace: directlabels
+   1 /    1 problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835
+Skipping since jointTargets.rds exists.
+Training sample model using 24 finite targets.
 Train errors:
     status targets
-1: correct      15
+1: correct      21
+2:     low       2
+3:    high       1
+Training group model using 24 finite targets.
+Train errors:
+    status targets
+1: correct      21
+2:     low       2
+3:    high       1
 Saved /home/tdhock/PeakSegPipeline-test/input/joint.model.RData
 Saved 1 jobProblems.bed files to /home/tdhock/PeakSegPipeline-test/input/jobs
-bash /home/tdhock/PeakSegPipeline-test/input/jobs/1/jobPeaks.sh 
-   1 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756
-   2 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33172756-33271222
-Found 3 samples to jointly segment.
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756/segmentations.RData
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32960899-33172756/peaks.bed
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33172756-33271222/segmentations.RData 
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33172756-33271222/peaks.bed
-   3 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954
-   4 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944/segmentations.RData
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954/segmentations.RData
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33692954-33974944/peaks.bed
-Writing 1 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33346734-33692954/peaks.bed
-   5 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002
-   6 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873
-Loading model from Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/segmentations.RData
-/home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873/segmentations.RData
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/peaks.bed
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35262977-35396873/peaks.bed
-   7 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479
-   8 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35584321-35642872
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479/segmentations.RData
-Found 3 samples to jointly segment.
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35396873-35553479/peaks.bed
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35584321-35642872/segmentations.RData 
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35584321-35642872/peaks.bed
-   9 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35697879-35959343
-  10 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709
-Loading model from Found 3 samples to jointly segment.
-/home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709/segmentations.RData
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37975634-38107709/peaks.bed
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35697879-35959343/segmentations.RData 
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35697879-35959343/peaks.bed
-  11 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38107709-38175025
-Found 3 samples to jointly segment.
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38107709-38175025/segmentations.RData 
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38107709-38175025/peaks.bed
-  12 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38209487-38281612
-  13 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236/segmentations.RData
-Found 3 samples to jointly segment.
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38281612-38369236/peaks.bed
-Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38209487-38281612/segmentations.RData 
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38209487-38281612/peaks.bed
-  14 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713
-  15 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134/segmentations.RData
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713/segmentations.RData
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38415713-38444134/peaks.bed
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38369236-38415713/peaks.bed
-  16 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485
-  17 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115/segmentations.RData
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485/segmentations.RData
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38635485-38751115/peaks.bed
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38585584-38635485/peaks.bed
-  18 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664
-  19 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105
+   1 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32990873-33132211
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32990873-33132211/segmentations.RData
+   2 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33132211-33156144
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33132211-33156144/segmentations.RData
+Writing Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:32990873-33132211/peakInfo.rds
+/home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33132211-33156144/peakInfo.rds
+   3 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33156144-33180464
+   4 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33180464-33190124
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33156144-33180464/segmentations.RData
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33180464-33190124/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33156144-33180464/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33180464-33190124/peakInfo.rds
+   5 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33190124-33206237
+   6 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33206237-33224554
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33190124-33206237/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33206237-33224554/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33190124-33206237/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33206237-33224554/peakInfo.rds
+   7 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33224554-33260703
+   8 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33457972-33485987
+Found 2 samples to jointly segment.
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33457972-33485987/segmentations.RData
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33224554-33260703/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33457972-33485987/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33224554-33260703/peakInfo.rds
+  10 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33525512-33586032
+   9 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33485987-33525512
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33485987-33525512/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33525512-33586032/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33485987-33525512/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33525512-33586032/peakInfo.rds
+  11 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33618486-33642930
+  12 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33700559-33974944
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33700559-33974944/segmentations.RData
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33618486-33642930/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33700559-33974944/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:33618486-33642930/peakInfo.rds
+  13 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34390457-34411424
+  14 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34481840-34515686
+Found Found 2 samples to jointly segment.
+2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34390457-34411424/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34481840-34515686/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34481840-34515686/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34390457-34411424/peakInfo.rds
+  15 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34522098-34578838
+  16 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34594088-34613201
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34594088-34613201/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34522098-34578838/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34594088-34613201/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34522098-34578838/peakInfo.rds
+  17 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34636789-34677679
+  18 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34677679-34702389
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34677679-34702389/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34636789-34677679/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34677679-34702389/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34636789-34677679/peakInfo.rds
+  19 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34834234-35028541
+  20 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35045705-35101578
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35045705-35101578/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34834234-35028541/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35045705-35101578/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:34834234-35028541/peakInfo.rds
+  21 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35101578-35123386
+  22 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/segmentations.RData
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35101578-35123386/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35182819-35261002/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35101578-35123386/peakInfo.rds
+  23 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35287904-35303135
+  24 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35307474-35336704
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35307474-35336704/segmentations.RData
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35287904-35303135/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35307474-35336704/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35287904-35303135/peakInfo.rds
+  25 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35337315-35362580
+  26 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35362580-35391718
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35337315-35362580/segmentations.RData
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35362580-35391718/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35337315-35362580/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35362580-35391718/peakInfo.rds
+  27 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35404710-35416229
+  28 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35416229-35426665
+FoundFound  2 2 samples to jointly segment.
+samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35404710-35416229/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35416229-35426665/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35416229-35426665/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35404710-35416229/peakInfo.rds
+  29 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35426665-35456441
+  30 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35456441-35475841
+FoundFound  22 samples to jointly segment.
+ samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35456441-35475841/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35426665-35456441/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35456441-35475841/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35426665-35456441/peakInfo.rds
+  31 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35475841-35484716
+  32 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35484716-35493813
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35475841-35484716/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35484716-35493813/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35475841-35484716/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35484716-35493813/peakInfo.rds
+  33 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35493813-35512116
+  34 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35583854-35625467
+Found Found 2 samples to jointly segment.
+2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35493813-35512116/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35583854-35625467/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35583854-35625467/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35493813-35512116/peakInfo.rds
+  36 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35764095-35789019
+Found 2 samples to jointly segment.
+  35 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35625467-35642768
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35625467-35642768/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35764095-35789019/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35625467-35642768/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35764095-35789019/peakInfo.rds
+  37 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35812614-35831715
+  38 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35831823-35853321
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35812614-35831715/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35831823-35853321/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35812614-35831715/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35831823-35853321/peakInfo.rds
+  39 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35853321-35876498
+  40 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35978205-36117051
+FoundFound  2 2 samples to jointly segment.
+samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35853321-35876498/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35978205-36117051/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35853321-35876498/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:35978205-36117051/peakInfo.rds
+  41 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:36904544-36924902
+  42 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37228810-37275007
+FoundFound  2 samples to jointly segment.
+2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:36904544-36924902/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37228810-37275007/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:36904544-36924902/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37228810-37275007/peakInfo.rds
+  43 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37714855-37915957
+  44 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37984749-38022122
+FoundFound  2 samples to jointly segment.
+2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37984749-38022122/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37984749-38022122/peakInfo.rds
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37714855-37915957/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:37714855-37915957/peakInfo.rds
+  45 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38022122-38042838
+  46 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38042838-38076430
+Loading model from Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38042838-38076430/segmentations.RData
+/home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38022122-38042838/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38042838-38076430/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38022122-38042838/peakInfo.rds
+  47 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38081566-38099938
+  48 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38112252-38126890
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38081566-38099938/segmentations.RDataFound 
+2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38112252-38126890/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38081566-38099938/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38112252-38126890/peakInfo.rds
+  49 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38126890-38146639
+  50 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38146639-38192848
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38126890-38146639/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38146639-38192848/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38146639-38192848/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38126890-38146639/peakInfo.rds
+  51 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38192848-38232240
+  52 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38232240-38259689
+Found 2 samples to jointly segment.
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38232240-38259689/segmentations.RDataWriting segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38192848-38232240/segmentations.RData 
+ 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38192848-38232240/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38232240-38259689/peakInfo.rds
+  53 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38274983-38328082
+  54 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38328082-38341997
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38274983-38328082/segmentations.RData
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38328082-38341997/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38274983-38328082/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38328082-38341997/peakInfo.rds
+  55 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38344154-38359217
+  56 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38363334-38383454
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38363334-38383454/segmentations.RData
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38344154-38359217/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38363334-38383454/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38344154-38359217/peakInfo.rds
+  57 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38383454-38395652
+  58 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38396093-38413226
+Loading model from Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38396093-38413226/segmentations.RData
+/home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38383454-38395652/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38396093-38413226/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38383454-38395652/peakInfo.rds
+  59 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38414575-38442230
+  60 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38442230-38507228
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38442230-38507228/segmentations.RData
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38414575-38442230/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38442230-38507228/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38414575-38442230/peakInfo.rds
+  61 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38625872-38645638
+  62 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38645638-38651882
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38645638-38651882/segmentations.RData
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38625872-38645638/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38645638-38651882/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38625872-38645638/peakInfo.rds
+  64 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38685426-38708891
+Found 2 samples to jointly segment.
+  63 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38651882-38672368
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38651882-38672368/segmentations.RData 
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38685426-38708891/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38651882-38672368/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38685426-38708891/peakInfo.rds
+  66 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38722920-38740678
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38722920-38740678/segmentations.RData
+  65 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38708891-38722920
+Found 2 samples to jointly segment.
+Writing segmentation and features to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38708891-38722920/segmentations.RData 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38722920-38740678/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38708891-38722920/peakInfo.rds
+  67 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38740678-38790607
+  68 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105
 Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105/segmentations.RData
-Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664/segmentations.RData
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105/peaks.bed
-Writing 0 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38751115-38790664/peaks.bed
-  21 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835
-  20 /   21 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357
+Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38740678-38790607/segmentations.RData
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38807475-38814105/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38740678-38790607/peakInfo.rds
+  69 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357
+  70 /   70 joint prediction problems /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835
 Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/segmentations.RData
-Writing 3 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/peaks.bed
 Loading model from /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357/segmentations.RData
-Writing 2 peaks to /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357/peaks.bed
-    chrom peakStart  peakEnd                         means
- 1: chr10  33183540 33225288           20.191770, 8.703722
- 2: chr10  33465652 33619573                      16.79369
- 3: chr10  35292980 35377282             16.41933, 9.50567
- 4: chr10  35815801 35865870           15.740079, 7.556332
- 5: chr10  38114357 38144819             10.50988,14.32976
- 6: chr10  38237608 38261034           15.888628, 9.712029
- 7: chr10  38301209 38354111             17.69062,12.91237
- 8: chr10  38384490 38407883             13.42453,12.75651
- 9: chr10  38647171 38668242             20.28214,10.78800
-10: chr10  38815694 38816169           10.216842, 2.747368
-11: chr10  38818443 38818541  7.071429,19.897959,14.336735
-                                          background.peak.means   loss.diff
- 1:  2.611100, 2.712879, 5.193949, 8.703722, 3.016144,20.191770 307992.5063
- 2:  2.037665, 2.240415, 3.424682, 1.728055, 2.159777,16.793693 839506.4314
- 3:  2.573932, 2.091983, 2.674945, 9.505670, 2.695416,16.419326 439323.7233
- 4:  3.429097, 2.387650, 5.072739, 7.556332, 2.295832,15.740079 556833.1247
- 5:  2.762896, 2.693486, 3.375378,10.509881, 2.914746,14.329755 201426.9905
- 6:  2.506601, 2.264373, 3.599712, 9.712029, 2.617775,15.888628 221149.7715
- 7:  2.522072, 2.442208, 2.027984,12.912366, 2.979471,17.690617 435062.1028
- 8:  3.207205, 2.691317, 2.333137,12.756508, 3.003292,13.424529 179313.4856
- 9:  2.300160, 2.043900, 2.673305, 6.810538, 2.405022,12.773848 179004.4081
-10: 11.397405, 5.795449, 0.408011,14.183158,10.216842, 2.747368   2601.4151
-11:  7.353565,14.734938, 4.276827,13.316547,18.489209, 5.410072    953.2795
-               problem.name
- 1: chr10:18024675-38818835
- 2: chr10:18024675-38818835
- 3: chr10:18024675-38818835
- 4: chr10:18024675-38818835
- 5: chr10:18024675-38818835
- 6: chr10:18024675-38818835
- 7: chr10:18024675-38818835
- 8: chr10:18024675-38818835
- 9: chr10:18024675-38818835
-10: chr10:18024675-38818835
-11: chr10:18024675-38818835
-bash /home/tdhock/PeakSegPipeline-test/input/peaks_matrix.tsv.sh 
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38818375-38818835/peakInfo.rds
+Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/jointProblems/chr10:38815199-38816357/peakInfo.rds
+               problem.name              jprob.name chrom peakStart  peakEnd
+ 1: chr10:18024675-38818835 chr10:33180464-33190124 chr10  33183570 33189976
+ 2: chr10:18024675-38818835 chr10:33457972-33485987 chr10  33465654 33481514
+ 3: chr10:18024675-38818835 chr10:33485987-33525512 chr10  33494262 33516821
+ 4: chr10:18024675-38818835 chr10:33525512-33586032 chr10  33534251 33560124
+ 5: chr10:18024675-38818835 chr10:35287904-35303135 chr10  35296445 35302727
+ 6: chr10:18024675-38818835 chr10:35307474-35336704 chr10  35312789 35326798
+ 7: chr10:18024675-38818835 chr10:35362580-35391718 chr10  35364686 35378202
+ 8: chr10:18024675-38818835 chr10:35493813-35512116 chr10  35494006 35503061
+ 9: chr10:18024675-38818835 chr10:35583854-35625467 chr10  35603838 35623822
+10: chr10:18024675-38818835 chr10:35812614-35831715 chr10  35818984 35825348
+11: chr10:18024675-38818835 chr10:35853321-35876498 chr10  35854798 35865645
+12: chr10:18024675-38818835 chr10:38112252-38126890 chr10  38116253 38122523
+13: chr10:18024675-38818835 chr10:38232240-38259689 chr10  38238327 38247236
+14: chr10:18024675-38818835 chr10:38274983-38328082 chr10  38300958 38327017
+15: chr10:18024675-38818835 chr10:38344154-38359217 chr10  38349546 38351347
+16: chr10:18024675-38818835 chr10:38383454-38395652 chr10  38384461 38387347
+17: chr10:18024675-38818835 chr10:38396093-38413226 chr10  38401804 38407515
+18: chr10:18024675-38818835 chr10:38645638-38651882 chr10  38646902 38651723
+19: chr10:18024675-38818835 chr10:38651882-38672368 chr10  38652010 38662178
+20: chr10:18024675-38818835 chr10:38685426-38708891 chr10  38696463 38707514
+21: chr10:18024675-38818835 chr10:38722920-38740678 chr10  38733532 38737797
+22: chr10:18024675-38818835 chr10:38815199-38816357 chr10  38815694 38816169
+23: chr10:18024675-38818835 chr10:38818375-38818835 chr10  38818438 38818533
+               problem.name              jprob.name chrom peakStart  peakEnd
+    peak.mean.vec sample.loss.diff.vec background.mean.vec sample.peaks.vec
+ 1:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 2:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 3:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 4:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 5:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 6:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 7:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 8:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+ 9:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+10:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+11:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+12:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+13:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+14:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+15:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+16:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+17:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+18:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+19:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+20:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+21:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+22:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+23:   <dgeMatrix>          <dgeMatrix>         <dgeMatrix>      <lgCMatrix>
+    peak.mean.vec sample.loss.diff.vec background.mean.vec sample.peaks.vec
+    group.peaks.vec sample.loss.diff group.loss.diff
+ 1:     <lgCMatrix>       13999.8299      13999.8299
+ 2:     <lgCMatrix>       62042.8711      62042.8711
+ 3:     <lgCMatrix>       22318.3721      22318.3721
+ 4:     <lgCMatrix>       30798.7158      30798.7158
+ 5:     <lgCMatrix>       21963.7111      21963.7111
+ 6:     <lgCMatrix>        6241.8881       6241.8881
+ 7:     <lgCMatrix>       47687.1265      47687.1265
+ 8:     <lgCMatrix>       32472.2433      32472.2433
+ 9:     <lgCMatrix>       57036.7569      57036.7569
+10:     <lgCMatrix>       10442.6066      10442.6066
+11:     <lgCMatrix>       71493.6243      71493.6243
+12:     <lgCMatrix>       18544.4296      18544.4296
+13:     <lgCMatrix>       16343.6442      16343.6442
+14:     <lgCMatrix>      233629.2985     233629.2985
+15:     <lgCMatrix>       26075.7247      26075.7247
+16:     <lgCMatrix>       10009.7382      10009.7382
+17:     <lgCMatrix>       44727.0454      44727.0454
+18:     <lgCMatrix>        9794.0312       9794.0312
+19:     <lgCMatrix>       16701.4813      16701.4813
+20:     <lgCMatrix>       30321.0719      30321.0719
+21:     <lgCMatrix>       13374.3657      13374.3657
+22:     <lgCMatrix>        2601.4151       2601.4151
+23:     <lgCMatrix>         675.4956        675.4956
+    group.peaks.vec sample.loss.diff group.loss.diff
 Reading predicted peaks in 1 jobPeaks.RData files.
-Writing peak height matrix to /home/tdhock/PeakSegPipeline-test/input/peaks_matrix_height.tsv ( 11 peaks x 3 samples )
-Read 12 labels.
-Read 9 labels.
-Read 21 joint problems, plotting 4 in chunk.
-Read 21 joint problems, plotting 3 in chunk.
-Read 3 samples of coverage.
-Read 2 samples of separate peak predictions.
-Read 1 joint peak predictions.
-Loading required namespace: animint2
-ReadWriting  3 samples of coverage.
-Read 2 samples of separate peak predictions.
-/home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:35182820-35398459/figure-predictions-zoomout.png
-Read 2 joint peak predictions.
-Loading required namespace: animint2
-Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:33061897-33974942/figure-predictions-zoomout.png
+Read Read 8 labels.
+6 labels.
+Read 70 joint problems, plotting 12 in chunk.
+Read 70 joint problems, plotting 5 in chunk.
+Read 2 samples of coverage.
+Read 1 samples of separate peak predictions.
+Read joint peak predictions: 3 peaks in 3 peakInfo.RData files, 5 problems.
+Read 2 samples of coverage.
+Read 1 samples of separate peak predictions.
+Read joint peak predictions: 4 peaks in 4 peakInfo.RData files, 12 problems.
 Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:35182820-35398459/figure-predictions.png
 Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:33061897-33974942/figure-predictions.png
-Read 15 labels.
-Read 21 joint problems, plotting 6 in chunk.
-Read 3 samples of coverage.
-Read 2 samples of separate peak predictions.
-Read 4 joint peak predictions.
-Loading required namespace: animint2
-Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:38041023-38444133/figure-predictions-zoomout.png
+Read 10 labels.
+Read 70 joint problems, plotting 16 in chunk.
+Read 2 samples of coverage.
+Read 1 samples of separate peak predictions.
+Read joint peak predictions: 6 peaks in 6 peakInfo.RData files, 16 problems.
 Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:38041023-38444133/figure-predictions.png
-ReadRead  12 labels.
-9 labels.
-Read 21 joint problems, plotting 3 in chunk.
-Read 21 joint problems, plotting 3 in chunk.
-Read 3 samples of coverage.
+Read 6 labels.
+Read 70 joint problems, plotting 3 in chunk.
+Read 8 labels.
+Read 70 joint problems, plotting 7 in chunk.
+Read 2 samples of coverage.
 Read 0 samples of separate peak predictions.
-Read 2 joint peak predictions.
-Read 3 samples of coverage.
-Read 2 samples of separate peak predictions.
-Read 1 joint peak predictions.
-Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:38807475-38819342/figure-predictions-zoomout.png
-Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:38585584-38790663/figure-predictions-zoomout.png
+Read joint peak predictions: 4 peaks in 2 peakInfo.RData files, 3 problems.
+Read 2 samples of coverage.
+Read 1 samples of separate peak predictions.
 Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:38807475-38819342/figure-predictions.png
+Read joint peak predictions: 4 peaks in 4 peakInfo.RData files, 7 problems.
 Writing /home/tdhock/PeakSegPipeline-test/input/problems/chr10:18024675-38818835/chunks/chr10:38585584-38790663/figure-predictions.png
-<!-- html table generated in R 3.4.2 by xtable 1.8-2 package -->
-<!-- Thu Dec 14 09:17:34 2017 -->
-<table border=1>
-<tr> <th>  </th> <th> peak </th> <th> peakBases </th> <th> loss.diff </th> <th> samples </th>  </tr>
-  <tr> <td align="right"> 1 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:35590490-36091180">chr10:35815801-35865870</a>
- </td> <td align="right"> 50069 </td> <td align="right"> 556833.12 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 2 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:34913621-35756641">chr10:35292980-35377282</a>
- </td> <td align="right"> 84302 </td> <td align="right"> 439323.72 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 3 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38063150-38592170">chr10:38301209-38354111</a>
- </td> <td align="right"> 52902 </td> <td align="right"> 435062.10 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 4 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:32995674-33413154">chr10:33183540-33225288</a>
- </td> <td align="right"> 41748 </td> <td align="right"> 307992.51 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 5 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38132191-38366451">chr10:38237608-38261034</a>
- </td> <td align="right"> 23426 </td> <td align="right"> 221149.77 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 6 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:37977278-38281898">chr10:38114357-38144819</a>
- </td> <td align="right"> 30462 </td> <td align="right"> 201426.99 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 7 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38279221-38513151">chr10:38384490-38407883</a>
- </td> <td align="right"> 23393 </td> <td align="right"> 179313.49 </td> <td> bcell,kidney </td> </tr>
-  <tr> <td align="right"> 8 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38552351-38763061">chr10:38647171-38668242</a>
- </td> <td align="right"> 21071 </td> <td align="right"> 179004.41 </td> <td> bcell,kidney </td> </tr>
-   </table>
-<!-- html table generated in R 3.4.2 by xtable 1.8-2 package -->
-<!-- Thu Dec 14 09:17:35 2017 -->
-<table border=1>
-<tr> <th>  </th> <th> peak </th> <th> peakBases </th> <th> loss.diff </th> <th> samples </th>  </tr>
-  <tr> <td align="right"> 1 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38813556-38818306">chr10:38815694-38816169</a>
- </td> <td align="right"> 475 </td> <td align="right"> 2601.42 </td> <td> Input,kidney </td> </tr>
-   </table>
-<!-- html table generated in R 3.4.2 by xtable 1.8-2 package -->
-<!-- Thu Dec 14 09:17:35 2017 -->
-<table border=1>
-<tr> <th>  </th> <th> peak </th> <th> peakBases </th> <th> loss.diff </th> <th> samples </th>  </tr>
-  <tr> <td align="right"> 1 </td> <td> 
-<a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:32773007-34312217">chr10:33465652-33619573</a>
- </td> <td align="right"> 153921 </td> <td align="right"> 839506.43 </td> <td> kidney:1 </td> </tr>
-   </table>
-<!-- html table generated in R 3.4.2 by xtable 1.8-2 package -->
-<!-- Thu Dec 14 09:17:39 2017 -->
-<table border=1>
-<tr> <th>  </th> <th> chunk </th> <th> image </th>  </tr>
-  <tr> <td align="right"> 1 </td> <td> <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:33061897-33974942">chr10:33061897-33974942</a> </td> <td> 
-<a href="problems/chr10:18024675-38818835/chunks/chr10:33061897-33974942/figure-predictions.png">
-  <img src="problems/chr10:18024675-38818835/chunks/chr10:33061897-33974942/figure-predictions-thumb.png" />
-</a>
- </td> </tr>
-  <tr> <td align="right"> 2 </td> <td> <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:35182820-35398459">chr10:35182820-35398459</a> </td> <td> 
-<a href="problems/chr10:18024675-38818835/chunks/chr10:35182820-35398459/figure-predictions.png">
-  <img src="problems/chr10:18024675-38818835/chunks/chr10:35182820-35398459/figure-predictions-thumb.png" />
-</a>
- </td> </tr>
-  <tr> <td align="right"> 3 </td> <td> <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38041023-38444133">chr10:38041023-38444133</a> </td> <td> 
-<a href="problems/chr10:18024675-38818835/chunks/chr10:38041023-38444133/figure-predictions.png">
-  <img src="problems/chr10:18024675-38818835/chunks/chr10:38041023-38444133/figure-predictions-thumb.png" />
-</a>
- </td> </tr>
-  <tr> <td align="right"> 4 </td> <td> <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38585584-38790663">chr10:38585584-38790663</a> </td> <td> 
-<a href="problems/chr10:18024675-38818835/chunks/chr10:38585584-38790663/figure-predictions.png">
-  <img src="problems/chr10:18024675-38818835/chunks/chr10:38585584-38790663/figure-predictions-thumb.png" />
-</a>
- </td> </tr>
-  <tr> <td align="right"> 5 </td> <td> <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:38807475-38819342">chr10:38807475-38819342</a> </td> <td> 
-<a href="problems/chr10:18024675-38818835/chunks/chr10:38807475-38819342/figure-predictions.png">
-  <img src="problems/chr10:18024675-38818835/chunks/chr10:38807475-38819342/figure-predictions-thumb.png" />
-</a>
- </td> </tr>
-   </table>
-<!-- html table generated in R 3.4.2 by xtable 1.8-2 package -->
-<!-- Thu Dec 14 09:17:39 2017 -->
-<table border=1>
-<tr> <th>  </th> <th> problem </th> <th> peak.regions </th> <th> peak.samples </th> <th> labeled.chunks </th> <th> labeled.regions </th> <th> labels </th>  </tr>
-  <tr> <td align="right"> 1 </td> <td> <a href="http://genome.ucsc.edu/cgi-bin/hgTracks?position=chr10:18024675-38818835">chr10:18024675-38818835</a> </td> <td align="right">  11 </td> <td align="right">  22 </td> <td align="right">   5 </td> <td align="right">  19 </td> <td align="right">  57 </td> </tr>
-   </table>
-Warning message:
-In checkSingleShowSelectedValue(meta$selectors) :
-  showSelected variables with only 1 level: chrom.box
+pass1 - making usageList (1 chroms): 0 millis
+pass2 - checking and writing primary data (19 records, 9 fields): 9 millis
+pass1 - making usageList (1 chroms): 1 millis
+pass2 - checking and writing primary data (1 records, 3 fields): 0 millis
+pass1 - making usageList (1 chroms): 0 millis
+pass2 - checking and writing primary data (70 records, 3 fields): 1 millis
+pass1 - making usageList (1 chroms): 0 millis
+pass2 - checking and writing primary data (21 records, 5 fields): 1 millis
+Created http://hubs.hpc.mcgill.ca/~thocking/PeakSegFPOP-/hub.txt
 > 
 > 
-tdhock@recycled:~/R/PeakSegPipeline.wiki(master*)$ R -e 'library(PeakSegPipeline);devtools::session_info()'
-
-R version 3.4.2 (2017-09-28) -- "Short Summer"
-Copyright (C) 2017 The R Foundation for Statistical Computing
-Platform: i686-pc-linux-gnu (32-bit)
-
-R is free software and comes with ABSOLUTELY NO WARRANTY.
-You are welcome to redistribute it under certain conditions.
-Type 'license()' or 'licence()' for distribution details.
-
-  Natural language support but running in an English locale
-
-R is a collaborative project with many contributors.
-Type 'contributors()' for more information and
-'citation()' on how to cite R or R packages in publications.
-
-Type 'demo()' for some demos, 'help()' for on-line help, or
-'help.start()' for an HTML browser interface to help.
-Type 'q()' to quit R.
-
-> library(PeakSegPipeline);devtools::session_info()
-Session info ------------------------------------------------------------------
- setting  value                       
- version  R version 3.4.2 (2017-09-28)
- system   i686, linux-gnu             
- ui       X11                         
- language en_US                       
- collate  en_US.UTF-8                 
- tz       Canada/Eastern              
- date     2017-12-14                  
-
-Packages ----------------------------------------------------------------------
- package         * version    date       source                                
- base            * 3.4.2      2017-11-18 local                                 
- colorspace        1.3-0      2016-11-01 R-Forge (R 3.3.1)                     
- compiler          3.4.2      2017-11-18 local                                 
- data.table        1.10.5     2017-08-28 Github (Rdatatable/data.table@a869907)
- datasets        * 3.4.2      2017-11-18 local                                 
- devtools          1.13.2     2017-06-02 cran (@1.13.2)                        
- digest            0.6.12     2017-01-27 cran (@0.6.12)                        
- geometry          0.3-6      2015-09-09 CRAN (R 3.2.2)                        
- ggplot2           2.2.1      2016-12-30 CRAN (R 3.4.1)                        
- graphics        * 3.4.2      2017-11-18 local                                 
- grDevices       * 3.4.2      2017-11-18 local                                 
- grid              3.4.2      2017-11-18 local                                 
- gtable            0.2.0      2016-02-26 CRAN (R 3.2.2)                        
- lazyeval          0.2.0      2016-06-12 CRAN (R 3.2.2)                        
- magic             1.5-6      2013-11-20 CRAN (R 3.2.2)                        
- memoise           1.1.0      2017-04-21 cran (@1.1.0)                         
- methods         * 3.4.2      2017-11-18 local                                 
- munsell           0.4.3      2016-02-13 CRAN (R 3.2.2)                        
- namedCapture      2017.06.01 2017-10-15 Github (tdhock/namedCapture@a6ca168)  
- parallel          3.4.2      2017-11-18 local                                 
- PeakError         2017.06.19 2017-06-21 local                                 
- PeakSegJoint      2017.08.11 2017-11-23 local                                 
- PeakSegPipeline * 2017.12.03 2017-12-14 local                                 
- penaltyLearning   2017.07.12 2017-08-07 local                                 
- plyr              1.8.4      2016-06-08 CRAN (R 3.2.2)                        
- Rcpp              0.12.13    2017-09-28 cran (@0.12.13)                       
- rlang             0.1.2      2017-08-09 cran (@0.1.2)                         
- scales            0.5.0      2017-08-24 cran (@0.5.0)                         
- stats           * 3.4.2      2017-11-18 local                                 
- tibble            1.3.4      2017-08-22 cran (@1.3.4)                         
- utils           * 3.4.2      2017-11-18 local                                 
- WeightedROC       2017.08.25 2017-08-25 local                                 
- withr             2.0.0      2017-07-28 cran (@2.0.0)                         
- xtable            1.8-2      2016-01-26 R-Forge (R 3.2.2)                     
-> 
-> 
-tdhock@recycled:~/R/PeakSegPipeline.wiki(master*)$ 
+tdhock@recycled:~$ 
 #+END_SRC
